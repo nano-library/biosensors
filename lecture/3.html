@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Transducer Classification & Thermal / Calorimetric Biosensors</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.MathJax = {
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div id="navigation">
+        <nav class="concept-nav" aria-label="Concept navigation">
+            <a class="nav-btn prev" href="2.html" rel="prev">\(\leftarrow\) Historical Overview & Evolution of Biosensors</a>
+
+            <a class="nav-btn home" href="../index.html">Contents</a>
+
+            <a class="nav-btn next" href="4.html" rel="next">Optical Transducers \(\rightarrow\)</a>
+        </nav>
+    </div>
+    <div id="title">
+        <h2>Transducer Classification & Thermal / Calorimetric Biosensors</h2>
+        <hr>
+    </div>
+    <div id="chapter">
+
+<h3>Types of Biosensors</h3>
+
+<p>
+Biosensors can be classified in more than one way. The lecture gives two classifications: one based on the <strong>bio-receptor</strong> (what recognises the analyte) and one based on the <strong>transducer</strong> (how the recognition event is converted into a measurable signal). The two schemes describe different parts of the same device, so they are independent of each other.
+</p>
+
+<h4>Classification Based on the Bio-receptor</h4>
+
+<p>
+The <strong>bio-receptor</strong> is the element that recognises the analyte. Biosensors are divided by whether this recognition happens through selective <em>binding</em> (affinity) or through a <em>catalysed reaction</em> (electrocatalytic).
+</p>
+
+<svg id="svg-biosensor-receptor-classification" viewBox="0 0 720 380" width="100%" role="img"
+     aria-label="Classification tree of biosensors based on bio-receptor: affinity based (antibody, nucleic acid) and electrocatalytic (enzyme, electro-catalytic nanomaterials)"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-biosensor-receptor-classification .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-biosensor-receptor-classification .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-biosensor-receptor-classification .t { font: 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-biosensor-receptor-classification .tb { font: 700 17px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-biosensor-receptor-classification .conn { stroke: var(--text); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    #svg-biosensor-receptor-classification .div { stroke: var(--rule); stroke-width: 1.2; stroke-dasharray: 5 4; }
+    #svg-biosensor-receptor-classification .root { fill: none; stroke: var(--text); stroke-width: 2; }
+    #svg-biosensor-receptor-classification .acc { fill: var(--accent); fill-opacity: 0.1; stroke: var(--accent); stroke-width: 2; }
+    #svg-biosensor-receptor-classification .lnk { fill: var(--link); fill-opacity: 0.1; stroke: var(--link); stroke-width: 2; }
+  </style>
+
+  <text class="ttl" x="360" y="28">Biosensors classified by bio-receptor</text>
+
+  <!-- connectors -->
+  <path class="conn" d="M360 92 V128 M190 128 H530 M190 128 V152 M530 128 V152"/>
+  <path class="conn" d="M190 196 V226 M105 226 H275 M105 226 V252 M275 226 V252"/>
+  <path class="conn" d="M530 196 V226 M445 226 H615 M445 226 V252 M615 226 V252"/>
+  <line class="div" x1="360" y1="210" x2="360" y2="372"/>
+
+  <!-- root -->
+  <rect class="root" x="285" y="48" width="150" height="44" rx="6"/>
+  <text class="tb" x="360" y="76">Biosensors</text>
+
+  <!-- level 2 -->
+  <rect class="acc" x="105" y="152" width="170" height="44" rx="6"/>
+  <text class="tb" x="190" y="180">Affinity based</text>
+  <rect class="lnk" x="445" y="152" width="170" height="44" rx="6"/>
+  <text class="tb" x="530" y="180">Electrocatalytic</text>
+
+  <!-- leaves: affinity -->
+  <rect class="acc" x="30" y="252" width="150" height="76" rx="6"/>
+  <text class="t" x="105" y="295">Antibody based</text>
+  <rect class="acc" x="200" y="252" width="150" height="76" rx="6"/>
+  <text class="t" x="275" y="285">Nucleic acid</text>
+  <text class="t" x="275" y="306">based</text>
+
+  <!-- leaves: electrocatalytic -->
+  <rect class="lnk" x="370" y="252" width="150" height="76" rx="6"/>
+  <text class="t" x="445" y="295">Enzyme based</text>
+  <rect class="lnk" x="540" y="252" width="150" height="76" rx="6"/>
+  <text class="t" x="615" y="275">Electro-catalytic</text>
+  <text class="t" x="615" y="295">nanomaterials</text>
+  <text class="t" x="615" y="315">based</text>
+
+  <!-- captions -->
+  <text class="cap" x="190" y="358">Recognition by selective binding</text>
+  <text class="cap" x="530" y="358">Recognition through catalysis</text>
+</svg>
+
+<ul>
+    <li>
+        <strong>Affinity-based biosensors:</strong> the bio-receptor selectively <em>binds</em> the analyte without necessarily converting it. The binding event itself is what the transducer converts into a signal.
+        <ul>
+            <li><strong>Antibody-based:</strong> an antibody binds its specific antigen (antibody–antigen recognition).</li>
+            <li><strong>Nucleic acid-based:</strong> a nucleic acid probe recognises a complementary nucleic acid sequence (hybridisation).</li>
+        </ul>
+    </li>
+    <li>
+        <strong>Electrocatalytic biosensors:</strong> recognition is coupled to a <em>catalysed reaction</em> of the analyte, which produces an electrochemical signal at the electrode.
+        <ul>
+            <li><strong>Enzyme-based:</strong> an enzyme catalyses the conversion of the analyte (its substrate) into a detectable product.</li>
+            <li><strong>Electro-catalytic nanomaterials-based:</strong> a nanomaterial provides the catalytic activity for the analyte's electrochemical reaction in place of a biological enzyme.</li>
+        </ul>
+    </li>
+</ul>
+
+<h4>Classification Based on the Transducer</h4>
+
+<p>
+The <strong>transducer</strong> converts the recognition event into a measurable signal. Biosensors are grouped by the type of physical or chemical signal that is measured: electrochemical, mechanical, optical or thermal.
+</p>
+
+<svg id="svg-biosensor-transducer-classification" viewBox="0 0 720 420" width="100%" role="img"
+     aria-label="Classification tree of biosensors based on transducer: electrochemical (amperometric, potentiometric, conductometric), mechanical (static, dynamic), optical (SPR based, colorimetric, fluorometric) and thermal"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-biosensor-transducer-classification .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-biosensor-transducer-classification .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-biosensor-transducer-classification .t { font: 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-biosensor-transducer-classification .tb { font: 700 17px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-biosensor-transducer-classification .conn { stroke: var(--text); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    #svg-biosensor-transducer-classification .root { fill: none; stroke: var(--text); stroke-width: 2; }
+    #svg-biosensor-transducer-classification .neu { fill: none; stroke: var(--text); stroke-width: 2; }
+    #svg-biosensor-transducer-classification .acc { fill: var(--accent); fill-opacity: 0.1; stroke: var(--accent); stroke-width: 2; }
+    #svg-biosensor-transducer-classification .hl { fill: var(--accent); fill-opacity: 0.08; stroke: var(--accent); stroke-width: 1.5; stroke-dasharray: 6 4; }
+  </style>
+
+  <text class="ttl" x="360" y="26">Biosensors classified by transducer</text>
+
+  <!-- highlight region (electrochemical branch) -->
+  <rect class="hl" x="14" y="138" width="176" height="240" rx="14"/>
+
+  <!-- root and top connectors -->
+  <rect class="root" x="285" y="44" width="150" height="44" rx="6"/>
+  <text class="tb" x="360" y="72">Biosensors</text>
+  <path class="conn" d="M360 88 V118 M102 118 H618 M102 118 V148 M274 118 V148 M446 118 V148 M618 118 V148"/>
+
+  <!-- level 2 -->
+  <rect class="acc" x="24" y="148" width="156" height="44" rx="6"/>
+  <text class="tb" x="102" y="176">Electrochemical</text>
+  <rect class="neu" x="196" y="148" width="156" height="44" rx="6"/>
+  <text class="tb" x="274" y="176">Mechanical</text>
+  <rect class="neu" x="368" y="148" width="156" height="44" rx="6"/>
+  <text class="tb" x="446" y="176">Optical</text>
+  <rect class="neu" x="540" y="148" width="156" height="44" rx="6"/>
+  <text class="tb" x="618" y="176">Thermal</text>
+
+  <!-- electrochemical leaves -->
+  <path class="conn" d="M36 192 V346 M36 242 H54 M36 294 H54 M36 346 H54"/>
+  <rect class="acc" x="54" y="222" width="126" height="40" rx="6"/>
+  <text class="t" x="117" y="247">Amperometric</text>
+  <rect class="acc" x="54" y="274" width="126" height="40" rx="6"/>
+  <text class="t" x="117" y="299">Potentiometric</text>
+  <rect class="acc" x="54" y="326" width="126" height="40" rx="6"/>
+  <text class="t" x="117" y="351">Conductometric</text>
+
+  <!-- mechanical leaves -->
+  <path class="conn" d="M208 192 V294 M208 242 H226 M208 294 H226"/>
+  <rect class="neu" x="226" y="222" width="126" height="40" rx="6"/>
+  <text class="t" x="289" y="247">Static</text>
+  <rect class="neu" x="226" y="274" width="126" height="40" rx="6"/>
+  <text class="t" x="289" y="299">Dynamic</text>
+
+  <!-- optical leaves -->
+  <path class="conn" d="M380 192 V346 M380 242 H398 M380 294 H398 M380 346 H398"/>
+  <rect class="neu" x="398" y="222" width="126" height="40" rx="6"/>
+  <text class="t" x="461" y="247">SPR based</text>
+  <rect class="neu" x="398" y="274" width="126" height="40" rx="6"/>
+  <text class="t" x="461" y="299">Colorimetric</text>
+  <rect class="neu" x="398" y="326" width="126" height="40" rx="6"/>
+  <text class="t" x="461" y="351">Fluorometric</text>
+
+  <!-- thermal note -->
+  <text class="cap" x="618" y="222">(no sub-types shown)</text>
+
+  <text class="cap" x="360" y="404">Dashed region: electrochemical transducers, highlighted in the lecture</text>
+</svg>
+
+<ul>
+    <li>
+        <strong>Electrochemical</strong> (the branch emphasised in the lecture): the recognition event is converted into an electrical signal.
+        <ul>
+            <li><strong>Amperometric:</strong> measures the <em>current</em> produced by an electrochemical (redox) reaction at the electrode.</li>
+            <li><strong>Potentiometric:</strong> measures the <em>potential difference</em> that develops at the sensing interface.</li>
+            <li><strong>Conductometric:</strong> measures changes in the <em>conductivity</em> of the sample or sensing layer.</li>
+        </ul>
+    </li>
+    <li>
+        <strong>Mechanical:</strong> the recognition event produces a mechanical response. The lecture lists <strong>static</strong> and <strong>dynamic</strong> modes without further detail. In general, static mode follows a deflection or stress, while dynamic mode follows a change in vibration (resonance) behaviour.
+    </li>
+    <li>
+        <strong>Optical:</strong> the recognition event changes a light-based signal.
+        <ul>
+            <li><strong>SPR based:</strong> surface plasmon resonance responds to a refractive-index change at a metal–dielectric interface.</li>
+            <li><strong>Colorimetric:</strong> detects a change in colour (absorbance).</li>
+            <li><strong>Fluorometric:</strong> detects a change in fluorescence emission.</li>
+        </ul>
+    </li>
+    <li>
+        <strong>Thermal:</strong> detects the heat absorbed or released during the biological reaction. No sub-types are listed in the lecture.
+    </li>
+</ul>
+
+<p>
+The two classifications can be combined, because the bio-receptor and the transducer are separate components. For example, an enzyme-based biosensor can use an amperometric transducer. Biological recognition (enzyme or antibody) and physical transduction (current, potential, light, mass or heat) remain distinct steps.
+</p>
+
+<p style="color: var(--muted); font-size: 0.9em;">
+Source cited on the slides: Merkoçi, A. (Ed.) (2009). <em>Biosensing using nanomaterials</em>. John Wiley &amp; Sons.
+</p>
+
+<h3>Thermal / Calorimetric Biosensors</h3>
+
+<p>
+In a <strong>thermal (calorimetric) biosensor</strong> the measured signal is <strong>heat</strong>. The biological reaction between the bio-receptor (typically an enzyme) and the analyte either releases or absorbs heat. The transducer converts the resulting temperature change into an electrical signal, which is then processed and displayed. Four steps stay distinct: biological recognition (enzyme reaction), generation of heat (reaction thermodynamics), transduction (temperature change to voltage) and signal processing and display.
+</p>
+
+<h4>Enthalpy Change of a Reaction</h4>
+
+<p>
+An enthalpy profile plots the enthalpy of the system against the <strong>reaction coordinate</strong>, which measures progress from reactants to products. Two quantities appear on it:
+</p>
+
+<ul>
+    <li><strong>Activation energy \(E_{\mathrm{a}}\):</strong> the energy barrier between the reactants and the top of the curve.</li>
+    <li><strong>Enthalpy change \(\Delta H\):</strong> the difference between the enthalpy of the products and that of the reactants. It determines the heat exchanged with the surroundings.</li>
+</ul>
+
+<svg id="svg-enthalpy-profiles" viewBox="0 0 720 416" width="100%" role="img"
+     aria-label="Schematic enthalpy profiles of an exothermic reaction and an endothermic reaction showing activation energy and enthalpy change"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-enthalpy-profiles .hd { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-enthalpy-profiles .t { font: 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-enthalpy-profiles .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-enthalpy-profiles .ax { stroke: var(--text); stroke-width: 1.5; stroke-linecap: round; fill: none; }
+    #svg-enthalpy-profiles .dsh { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 5 4; fill: none; }
+    #svg-enthalpy-profiles .div { stroke: var(--rule); stroke-width: 1.2; }
+    #svg-enthalpy-profiles .exo { stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; fill: none; }
+    #svg-enthalpy-profiles .endo { stroke: var(--link); stroke-width: 2.5; stroke-linecap: round; fill: none; }
+    #svg-enthalpy-profiles .arr { stroke: var(--text); stroke-width: 2; stroke-linecap: round; fill: none; marker-end: url(#svg-enthalpy-profiles-head); }
+    #svg-enthalpy-profiles .head { fill: var(--text); }
+    #svg-enthalpy-profiles .lbl {
+      width: 100%; height: 100%; display: flex; align-items: center;
+      justify-content: center; font: 17px/1 "Times New Roman", Times, serif;
+      color: var(--text); white-space: nowrap;
+    }
+  </style>
+
+  <defs>
+    <marker id="svg-enthalpy-profiles-head" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto">
+      <path class="head" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+  </defs>
+
+  <line class="div" x1="360" y1="52" x2="360" y2="372"/>
+
+  <!-- Exothermic panel -->
+  <text class="hd" x="192" y="40">Exothermic reaction</text>
+  <line class="ax" x1="40" y1="300" x2="40" y2="56"/>
+  <line class="ax" x1="40" y1="300" x2="340" y2="300"/>
+  <text class="t" transform="rotate(-90 28 178)" x="28" y="178">Enthalpy</text>
+  <text class="t" x="192" y="326">Reaction coordinate</text>
+
+  <path class="exo" d="M56 170 H96 C150 170 150 80 200 80 C250 80 250 250 304 250 H336"/>
+  <line class="dsh" x1="118" y1="170" x2="222" y2="170"/>
+  <line class="dsh" x1="222" y1="250" x2="280" y2="250"/>
+  <line class="arr" x1="198" y1="170" x2="198" y2="82"/>
+  <line class="arr" x1="222" y1="170" x2="222" y2="248"/>
+
+  <foreignObject x="162" y="118" width="32" height="24" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl">\( E_{\mathrm{a}} \)</div>
+  </foreignObject>
+  <foreignObject x="178" y="198" width="36" height="24" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl">\( \Delta H \)</div>
+  </foreignObject>
+
+  <text class="t" x="76" y="192">Reactants</text>
+  <text class="t" x="312" y="272">Products</text>
+  <text class="t" x="192" y="352">Enthalpy of reactants &gt; products</text>
+  <foreignObject x="112" y="362" width="160" height="28" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl">\( \Delta H &lt; 0 \)</div>
+  </foreignObject>
+
+  <!-- Endothermic panel -->
+  <g transform="translate(360 0)">
+    <text class="hd" x="192" y="40">Endothermic reaction</text>
+    <line class="ax" x1="40" y1="300" x2="40" y2="56"/>
+    <line class="ax" x1="40" y1="300" x2="340" y2="300"/>
+    <text class="t" transform="rotate(-90 28 178)" x="28" y="178">Enthalpy</text>
+    <text class="t" x="192" y="326">Reaction coordinate</text>
+
+    <path class="endo" d="M56 250 H96 C150 250 150 80 200 80 C250 80 250 170 304 170 H336"/>
+    <line class="dsh" x1="118" y1="250" x2="288" y2="250"/>
+    <line class="dsh" x1="222" y1="170" x2="288" y2="170"/>
+    <line class="arr" x1="198" y1="250" x2="198" y2="82"/>
+    <line class="arr" x1="290" y1="250" x2="290" y2="172"/>
+
+    <foreignObject x="162" y="178" width="32" height="24" overflow="visible">
+      <div xmlns="http://www.w3.org/1999/xhtml" class="lbl">\( E_{\mathrm{a}} \)</div>
+    </foreignObject>
+    <foreignObject x="244" y="200" width="36" height="24" overflow="visible">
+      <div xmlns="http://www.w3.org/1999/xhtml" class="lbl">\( \Delta H \)</div>
+    </foreignObject>
+
+    <text class="t" x="76" y="272">Reactants</text>
+    <text class="t" x="312" y="148">Products</text>
+    <text class="t" x="192" y="352">Enthalpy of reactants &lt; products</text>
+    <foreignObject x="112" y="362" width="160" height="28" overflow="visible">
+      <div xmlns="http://www.w3.org/1999/xhtml" class="lbl">\( \Delta H &gt; 0 \)</div>
+    </foreignObject>
+  </g>
+
+  <text class="cap" x="360" y="402">Schematic enthalpy profiles (not to scale)</text>
+</svg>
+
+<ul>
+    <li>
+        <strong>Exothermic reaction:</strong> the enthalpy of the reactants is greater than that of the products, so \(\Delta H\) is negative. Heat is <em>released</em> to the surroundings and the temperature rises.
+    </li>
+    <li>
+        <strong>Endothermic reaction:</strong> the enthalpy of the reactants is less than that of the products, so \(\Delta H\) is positive. Heat is <em>absorbed</em> from the surroundings and the temperature falls.
+    </li>
+</ul>
+
+<p>
+In a calorimetric biosensor the heat measured depends on \(\Delta H\) and on the amount of analyte that reacts. It does not depend on \(E_{\mathrm{a}}\).
+</p>
+
+<h4>Heat Released and Temperature Change</h4>
+
+<p>
+The heat \(Q\) produced by the reaction is proportional to the number of moles of product formed:
+</p>
+
+\[
+Q = -\,n_p\,\Delta H \tag{1}
+\]
+
+<p>
+The minus sign makes \(Q\) positive when \(\Delta H\) is negative, that is, for an exothermic reaction that releases heat. This heat warms the solution in the reaction cell:
+</p>
+
+\[
+Q = m\,C_p\,\Delta T \tag{2}
+\]
+
+<p>
+Equating (1) and (2) and solving for \(\Delta T\) gives the temperature change produced by the reaction:
+</p>
+
+\[
+\Delta T = \frac{-\,n_p\,\Delta H}{m\,C_p} \tag{3}
+\]
+
+<p>Where:</p>
+
+<ul>
+    <li>\(Q\) = heat.</li>
+    <li>\(\Delta H\) = molar enthalpy (in \(\text{J mol}^{-1}\)).</li>
+    <li>\(n_p\) = molar number of products (in mol).</li>
+    <li>\(\Delta T\) = temperature change.</li>
+    <li>\(C_p\) = heat capacity (used in \(\text{J g}^{-1}\,\text{K}^{-1}\) in the problem below).</li>
+    <li>\(m\) = mass of the product (called the effective mass in the problem below).</li>
+</ul>
+
+<p>
+Equation (3) shows that \(\Delta T\) is directly proportional to \(n_p\). If the analyte is completely converted, \(n_p\) is set by the amount of analyte, so the measured temperature change is a measure of the analyte concentration.
+</p>
+
+<h4>Thermopile Output Voltage</h4>
+
+<p>
+The temperature change is converted into a voltage by a <strong>thermopile</strong>, which is a set of thermocouples. Each thermocouple produces a small voltage proportional to the temperature difference across it (the <strong>Seebeck effect</strong>). The thermocouples are connected so that their voltages add up.
+</p>
+
+\[
+\Delta V = n\,\varepsilon\,\Delta T \tag{4}
+\]
+
+<p>
+Substituting \(\Delta T\) from equation (3):
+</p>
+
+\[
+\Delta V = n\,\varepsilon\,\frac{-\,n_p\,\Delta H}{m\,C_p} \tag{5}
+\]
+
+<p>Where:</p>
+
+<ul>
+    <li>\(\Delta V\) = output potential difference.</li>
+    <li>\(\varepsilon\) = Seebeck coefficient (in \(\text{V K}^{-1}\)).</li>
+    <li>\(n\) = number of thermocouples.</li>
+    <li>\(\Delta H\), \(n_p\), \(\Delta T\), \(C_p\) and \(m\) are as defined above.</li>
+</ul>
+
+<p>
+The two steps can be told apart in equation (5). The factor \(\dfrac{-\,n_p\,\Delta H}{m\,C_p}\) comes from the biological reaction and its heat. The factor \(n\,\varepsilon\) belongs to the transducer and sets how strongly \(\Delta T\) is amplified into a voltage.
+</p>
+
+<h4>Flow-Injection Calorimetric Biosensor</h4>
+
+<p>
+The figure shows the principle of a flow-injection calorimetric biosensor. The slides take it from a study that used immobilised chicken liver esterase to detect dichlorvos residue.
+</p>
+
+<svg id="svg-flow-injection-calorimetric-biosensor" viewBox="0 0 720 470" width="100%" role="img"
+     aria-label="Principle of a flow-injection calorimetric biosensor: sample and buffer containers, injection valve, peristaltic pump, thermostat, enzyme reaction cell, reference cell, thermopile sensor, A/D converter and PC"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-flow-injection-calorimetric-biosensor .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-flow-injection-calorimetric-biosensor .t { font: 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-flow-injection-calorimetric-biosensor .tb { font: 700 17px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-flow-injection-calorimetric-biosensor .num { font: 700 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-flow-injection-calorimetric-biosensor .key { font: 14px "Times New Roman", Times, serif; fill: var(--text); text-anchor: start; }
+    #svg-flow-injection-calorimetric-biosensor .keyh { font: 700 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: start; }
+    #svg-flow-injection-calorimetric-biosensor .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-flow-injection-calorimetric-biosensor .shape { fill: none; stroke: var(--text); stroke-width: 2; stroke-linejoin: round; }
+    #svg-flow-injection-calorimetric-biosensor .enz { fill: var(--accent); fill-opacity: 0.1; stroke: var(--accent); stroke-width: 2; }
+    #svg-flow-injection-calorimetric-biosensor .tdc { fill: var(--link); fill-opacity: 0.1; stroke: var(--link); stroke-width: 2; }
+    #svg-flow-injection-calorimetric-biosensor .adi { fill: var(--muted); fill-opacity: 0.08; stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 6 4; }
+    #svg-flow-injection-calorimetric-biosensor .pipe { stroke: var(--text); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    #svg-flow-injection-calorimetric-biosensor .pa { stroke: var(--text); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; fill: none; marker-end: url(#svg-flow-injection-calorimetric-biosensor-head); }
+    #svg-flow-injection-calorimetric-biosensor .sig { stroke: var(--link); stroke-width: 2; stroke-linecap: round; fill: none; marker-end: url(#svg-flow-injection-calorimetric-biosensor-shead); }
+    #svg-flow-injection-calorimetric-biosensor .dot { fill: var(--text); }
+    #svg-flow-injection-calorimetric-biosensor .head { fill: var(--text); }
+    #svg-flow-injection-calorimetric-biosensor .shead { fill: var(--link); }
+    #svg-flow-injection-calorimetric-biosensor .lbl {
+      width: 100%; height: 100%; display: flex; align-items: center;
+      justify-content: center; font: 17px/1 "Times New Roman", Times, serif;
+      color: var(--text); white-space: nowrap;
+    }
+    #svg-flow-injection-calorimetric-biosensor .lbl.sg { color: var(--link); }
+  </style>
+
+  <defs>
+    <marker id="svg-flow-injection-calorimetric-biosensor-head" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto">
+      <path class="head" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+    <marker id="svg-flow-injection-calorimetric-biosensor-shead" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto">
+      <path class="shead" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+  </defs>
+
+  <text class="ttl" x="360" y="26">Flow-injection calorimetric biosensor (principle)</text>
+
+  <!-- Key -->
+  <text class="keyh" x="20" y="46">Key</text>
+  <text class="key" x="20" y="68">(1) Sample container</text>
+  <text class="key" x="20" y="86">(2) Buffer container</text>
+  <text class="key" x="20" y="104">(3) Injection valve</text>
+  <text class="key" x="20" y="122">(4) Peristaltic pump</text>
+  <text class="key" x="20" y="140">(5) Thermoelectric thermostat</text>
+  <text class="key" x="20" y="158">(6) Enzyme reaction cell</text>
+  <text class="key" x="20" y="176">(7) Reference cell</text>
+  <text class="key" x="20" y="194">(8) Thermopile sensor</text>
+  <text class="key" x="20" y="212">(9) A/D converter</text>
+
+  <!-- Signal chain: PC and A/D -->
+  <rect class="shape" x="300" y="44" width="100" height="40" rx="4"/>
+  <text class="tb" x="350" y="70">PC</text>
+  <rect class="shape" x="462" y="44" width="100" height="40" rx="4"/>
+  <text class="num" x="484" y="70">9</text>
+  <text class="t" x="530" y="70">A/D</text>
+  <line class="sig" x1="462" y1="64" x2="402" y2="64"/>
+  <line class="sig" x1="512" y1="170" x2="512" y2="86"/>
+  <foreignObject x="522" y="120" width="48" height="24" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl sg">\( \Delta V \)</div>
+  </foreignObject>
+
+  <!-- Adiabatic enclosure -->
+  <rect class="adi" x="420" y="116" width="188" height="188" rx="8"/>
+  <text class="cap" transform="rotate(-90 630 210)" x="630" y="210">Adiabatic condition</text>
+
+  <!-- Waste lines -->
+  <path class="pa" d="M446 196 V104 H408"/>
+  <text class="t" x="372" y="109">Waste</text>
+  <path class="pa" d="M582 196 V104 H630"/>
+  <text class="t" x="668" y="109">Waste</text>
+
+  <!-- Cells and thermopile -->
+  <rect class="enz" x="436" y="196" width="52" height="100" rx="4"/>
+  <text class="num" x="462" y="252">6</text>
+  <rect class="shape" x="540" y="196" width="52" height="100" rx="4"/>
+  <text class="num" x="566" y="252">7</text>
+  <rect class="tdc" x="456" y="170" width="112" height="26" rx="3"/>
+  <text class="num" x="512" y="189">8</text>
+
+  <!-- Thermostat with coils -->
+  <rect class="shape" x="426" y="310" width="176" height="62" rx="4"/>
+  <text class="num" x="514" y="346">5</text>
+  <path class="pipe" d="M462 364 L462 358 L452 350 L472 342 L452 334 L472 326 L462 320 L462 318"/>
+  <path class="pipe" d="M566 364 L566 358 L556 350 L576 342 L556 334 L576 326 L566 320 L566 318"/>
+  <path class="pa" d="M462 318 V298"/>
+  <path class="pa" d="M566 318 V298"/>
+
+  <!-- Feed from pump to coils -->
+  <path class="pa" d="M370 336 H392 V392 H566 V364"/>
+  <path class="pa" d="M462 392 V364"/>
+  <circle class="dot" cx="462" cy="392" r="3.5"/>
+
+  <!-- Pump -->
+  <rect class="shape" x="290" y="310" width="80" height="52" rx="6"/>
+  <circle class="shape" cx="342" cy="336" r="15"/>
+  <circle class="dot" cx="342" cy="336" r="4"/>
+  <text class="num" x="306" y="342">4</text>
+  <line class="pa" x1="236" y1="336" x2="288" y2="336"/>
+
+  <!-- Injection valve -->
+  <circle class="shape" cx="210" cy="336" r="26"/>
+  <circle class="dot" cx="226" cy="336" r="2.5"/>
+  <circle class="dot" cx="218" cy="350" r="2.5"/>
+  <circle class="dot" cx="202" cy="350" r="2.5"/>
+  <circle class="dot" cx="194" cy="336" r="2.5"/>
+  <circle class="dot" cx="202" cy="322" r="2.5"/>
+  <circle class="dot" cx="218" cy="322" r="2.5"/>
+  <text class="num" x="210" y="341">3</text>
+
+  <!-- Substrate inlet -->
+  <path class="pa" d="M210 424 V364"/>
+  <text class="t" x="210" y="446">Substrate</text>
+
+  <!-- Flasks -->
+  <polygon class="shape" points="58,236 82,236 82,254 98,286 42,286 58,254"/>
+  <text class="num" x="70" y="276">1</text>
+  <text class="t" x="70" y="306">Sample</text>
+  <polygon class="shape" points="58,356 82,356 82,374 98,406 42,406 58,374"/>
+  <text class="num" x="70" y="396">2</text>
+  <text class="t" x="70" y="428">Buffer</text>
+  <path class="pa" d="M90 270 H150 V336 H182"/>
+  <path class="pipe" d="M90 390 H150 V336"/>
+  <circle class="dot" cx="150" cy="336" r="3.5"/>
+
+  <!-- Legend -->
+  <rect class="enz" x="410" y="408" width="16" height="16" rx="2"/>
+  <text class="key" x="434" y="421">Recognition (enzyme reaction cell)</text>
+  <rect class="tdc" x="410" y="432" width="16" height="16" rx="2"/>
+  <text class="key" x="434" y="445">Transduction (thermopile, signal path)</text>
+</svg>
+
+<p>The flow path in the figure runs as follows:</p>
+
+<ul>
+    <li>The <strong>buffer</strong> (2) is the carrier stream. The substrate (sample) is introduced through the <strong>injection valve</strong> (3), and the <strong>peristaltic pump</strong> (4) drives the stream through the system.</li>
+    <li>The <strong>thermoelectric thermostat</strong> (5) brings the stream to a controlled temperature before it enters the measuring cells.</li>
+    <li>In the <strong>enzyme reaction cell</strong> (6) the substrate reacts with the enzyme (<em>biological recognition</em>) and the reaction heat is released. A <strong>reference cell</strong> (7) sits beside it, and both cells discharge to waste.</li>
+    <li>The <strong>thermopile sensor</strong> (8) converts the temperature change into a voltage \(\Delta V\) (<em>transduction</em>, equation 4).</li>
+    <li>The <strong>A/D converter</strong> (9) digitises the voltage and the <strong>PC</strong> records and displays the result (<em>signal processing and display</em>).</li>
+</ul>
+
+<p>
+The cells are enclosed under <strong>adiabatic condition</strong>, meaning that heat exchange with the surroundings is minimised, so the temperature change reflects the heat of the reaction. The notes do not state the exact role of the reference cell. In a two-cell arrangement like this one, its usual purpose is to let the thermopile respond to the difference between the two cells, so that temperature effects common to both are cancelled. The signal chain is therefore:
+</p>
+
+\[
+\text{substrate} \xrightarrow{\ \text{enzyme}\ } \text{heat } Q \longrightarrow \Delta T \xrightarrow{\ \text{thermopile}\ } \Delta V \longrightarrow \text{A/D} \longrightarrow \text{PC}
+\]
+
+<h4>Numerical Problem</h4>
+
+<div class="problem">
+
+  <p class="problem-tag">Problem 1</p>
+
+  <p>
+    An enzyme-based flow-injection calorimetric biosensor is proposed for measuring substrate SubT. A 100 µL sample contains 40 mM SubT. Assume complete 1:1 conversion. Given that \(\Delta H = -80\ \text{kJ mol}^{-1}\), effective mass \(m = 0.40\ \text{g}\), heat capacity \(C_p = 4.18\ \text{J g}^{-1}\,\text{K}^{-1}\), \(N = 40\) thermocouples and Seebeck coefficient \(\varepsilon = 80\ \mu\text{V K}^{-1}\).
+  </p>
+
+  <ol type="a">
+    <li>Calculate the heat released and the corresponding temperature rise.</li>
+    <li>Calculate the thermopile output voltage in mV.</li>
+  </ol>
+
+  <details class="solution">
+
+    <summary>Solution</summary>
+
+    <div class="solution-body">
+
+      <p><strong>Idea:</strong> Find the moles of product from concentration and volume. Then use \(Q = -n_p\,\Delta H\) for the heat, \(\Delta T = Q/(m\,C_p)\) for the temperature rise, and \(\Delta V = N\,\varepsilon\,\Delta T\) for the thermopile voltage. Here \(N\) is the number of thermocouples (written \(n\) in equation 4).</p>
+
+      <p><strong>(a) Heat released and temperature rise</strong></p>
+
+      <p>Amount of substrate in the sample (\(100\ \mu\text{L} = 1.00\times10^{-4}\ \text{L}\), \(40\ \text{mM} = 0.040\ \text{mol L}^{-1}\)):</p>
+
+      \[
+      n_{\mathrm{SubT}} = C\,V = (0.040\ \text{mol L}^{-1})(1.00\times10^{-4}\ \text{L}) = 4.0\times10^{-6}\ \text{mol}
+      \]
+
+      <p>With complete 1:1 conversion, the moles of product equal the moles of substrate, so \(n_p = 4.0\times10^{-6}\ \text{mol}\). Converting \(\Delta H = -80\ \text{kJ mol}^{-1} = -8.0\times10^{4}\ \text{J mol}^{-1}\) and using equation (1):</p>
+
+      \[
+      Q = -\,n_p\,\Delta H = -(4.0\times10^{-6}\ \text{mol})(-8.0\times10^{4}\ \text{J mol}^{-1}) = 0.32\ \text{J}
+      \]
+
+      <p>Temperature rise from equation (2) rearranged:</p>
+
+      \[
+      \Delta T = \frac{Q}{m\,C_p} = \frac{0.32\ \text{J}}{(0.40\ \text{g})(4.18\ \text{J g}^{-1}\,\text{K}^{-1})} = \frac{0.32}{1.672}\ \text{K} \approx 0.191\ \text{K}
+      \]
+
+      <p class="answer">
+        <strong>Answer (a):</strong> The heat released is \(0.32\ \text{J}\) and the temperature rise is \(\Delta T \approx 0.19\ \text{K}\).
+      </p>
+
+      <p><strong>(b) Thermopile output voltage</strong></p>
+
+      <p>Using equation (4) with \(N = 40\), \(\varepsilon = 80\ \mu\text{V K}^{-1}\) and \(\Delta T = 0.1914\ \text{K}\):</p>
+
+      \[
+      \Delta V = N\,\varepsilon\,\Delta T = (40)(80\ \mu\text{V K}^{-1})(0.1914\ \text{K})
+      \]
+
+      \[
+      \Delta V = (3200\ \mu\text{V K}^{-1})(0.1914\ \text{K}) \approx 612\ \mu\text{V} \approx 0.61\ \text{mV}
+      \]
+
+      <p class="answer">
+        <strong>Answer (b):</strong> The thermopile output voltage is about \(0.61\ \text{mV}\).
+      </p>
+
+      <p>
+        <strong>Meaning of the result:</strong> A single thermocouple would give only \(80\ \mu\text{V K}^{-1} \times 0.191\ \text{K} \approx 15\ \mu\text{V}\). Connecting 40 thermocouples in a thermopile multiplies this by 40, giving a voltage that can be measured. The calculation assumes that all the reaction heat warms the effective mass of \(0.40\ \text{g}\) with no heat loss, as in the adiabatic condition described above.
+      </p>
+
+    </div>
+
+  </details>
+
+</div>
+
+<p style="color: var(--muted); font-size: 0.9em;">
+Sources: Zheng, Y.-H., et al. "Detection of dichlorvos residue by flow injection calorimetric biosensor based on immobilized chicken liver esterase." <em>Journal of Food Engineering</em> 74.1 (2006): 24–29.
+</p>
+
+
+        <hr>
+    </div>
+</body>

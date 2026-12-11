@@ -1,0 +1,1627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Biosensor Characterization, Signal Enhancement & Analytical Performance</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.MathJax = {
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div id="navigation">
+        <nav class="concept-nav" aria-label="Concept navigation">
+            <a class="nav-btn prev" href="8.html" rel="prev">\(\leftarrow\) Nanomaterials & Post-Fabrication Biosensor</a>
+
+            <a class="nav-btn home" href="../index.html">Contents</a>
+        </nav>
+    </div>
+    <div id="title">
+        <h2>Biosensor Characterization, Signal Enhancement & Analytical Performance</h2>
+        <hr>
+    </div>
+    <div id="chapter">
+		<h3>Characterizing a Biosensor After Fabrication</h3>
+
+<p>
+Once the sensor has been built, characterization asks two separate questions about the finished surface:
+</p>
+
+<ul>
+    <li><strong>Finding the bioreceptor:</strong> checking that the recognition element (here, antibodies) is actually present on the sensing surface after immobilization.</li>
+    <li><strong>Testing what the nanomaterial adds:</strong> checking what the nanomaterial layer contributes to the sensor. This could mean the surface it provides for the bioreceptor or its effect on the signal.</li>
+</ul>
+
+<p>
+These two questions are kept apart because they test different layers of the device. The bioreceptor is responsible for <em>recognition</em>, and the nanomaterial supports the <em>transduction</em> side.
+</p>
+
+<p>
+The figure shows the fabricated sensing surface that is being characterized: a substrate carrying a nanomaterial network, nanoparticles, and antibody bioreceptors that can capture the analyte.
+</p>
+
+<svg id="svg-biosensor-characterization-surface" viewBox="0 0 720 450" width="100%" role="img"
+     aria-label="Fabricated biosensor surface: substrate with nanomaterial network, nanoparticles, antibodies and analyte"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-biosensor-characterization-surface { --c-orange: #b45309; }
+    @media (prefers-color-scheme: dark) {
+      #svg-biosensor-characterization-surface { --c-orange: #f0a35e; }
+    }
+    #svg-biosensor-characterization-surface .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-biosensor-characterization-surface .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-biosensor-characterization-surface .lg { font: 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: start; }
+    #svg-biosensor-characterization-surface .lbl { font: 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-biosensor-characterization-surface .top { fill: var(--muted); fill-opacity: 0.12; stroke: var(--text); stroke-width: 1.5; stroke-linejoin: round; }
+    #svg-biosensor-characterization-surface .side { fill: var(--muted); fill-opacity: 0.3; stroke: var(--text); stroke-width: 1.5; stroke-linejoin: round; }
+    #svg-biosensor-characterization-surface .wire { stroke: var(--text); stroke-width: 3; stroke-linecap: round; fill: none; }
+    #svg-biosensor-characterization-surface .np { fill: var(--c-orange); fill-opacity: 0.85; stroke: var(--c-orange); stroke-width: 1.5; }
+    #svg-biosensor-characterization-surface .ab { stroke: var(--accent); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    #svg-biosensor-characterization-surface .an { fill: var(--link); fill-opacity: 0.85; stroke: var(--link); stroke-width: 1.5; }
+    #svg-biosensor-characterization-surface .arr { stroke: var(--link); stroke-width: 2; stroke-dasharray: 5 4; stroke-linecap: round; fill: none; marker-end: url(#svg-biosensor-characterization-surface-head); }
+    #svg-biosensor-characterization-surface .head { fill: var(--link); }
+    #svg-biosensor-characterization-surface .div { stroke: var(--rule); stroke-width: 1; }
+  </style>
+
+  <defs>
+    <marker id="svg-biosensor-characterization-surface-head" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto">
+      <path class="head" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+  </defs>
+
+  <text class="ttl" x="360" y="28">Fabricated biosensor surface</text>
+  <text class="cap" x="360" y="48">Schematic</text>
+
+  <!-- Substrate slab -->
+  <polygon class="side" points="90,285 310,350 310,376 90,311"/>
+  <polygon class="side" points="310,350 650,255 650,281 310,376"/>
+  <polygon class="top" points="90,285 430,205 650,255 310,350"/>
+
+  <!-- Nanomaterial network: strands along the long direction -->
+  <path class="wire" d="M138 296 C200 270 260 302 320 270 S430 244 470 222"/>
+  <path class="wire" d="M182 309 C244 283 304 315 364 283 S474 257 514 235"/>
+  <path class="wire" d="M226 322 C288 296 348 328 408 296 S518 270 558 248"/>
+  <path class="wire" d="M270 335 C332 309 392 341 452 309 S562 283 602 261"/>
+
+  <!-- Nanomaterial network: cross strands -->
+  <path class="wire" d="M160 270 C192 292 212 282 252 306 S330 320 368 331"/>
+  <path class="wire" d="M228 254 C260 276 280 266 320 290 S398 304 436 315"/>
+  <path class="wire" d="M296 238 C328 260 348 250 388 274 S466 288 504 299"/>
+  <path class="wire" d="M364 222 C396 244 416 234 456 258 S534 272 572 283"/>
+
+  <!-- Nanoparticles -->
+  <circle class="np" cx="212" cy="301" r="7"/>
+  <circle class="np" cx="300" cy="288" r="7"/>
+  <circle class="np" cx="352" cy="314" r="7"/>
+  <circle class="np" cx="470" cy="270" r="7"/>
+  <circle class="np" cx="500" cy="241" r="7"/>
+  <circle class="np" cx="590" cy="262" r="7"/>
+
+  <!-- Antibodies (bioreceptors) -->
+  <path class="ab" d="M250 300 L250 255 M250 255 L226 225 M250 255 L274 225"/>
+  <path class="ab" d="M400 262 L400 217 M400 217 L376 187 M400 217 L424 187"/>
+  <path class="ab" d="M540 252 L540 207 M540 207 L516 177 M540 207 L564 177"/>
+
+  <!-- Analytes -->
+  <circle class="an" cx="330" cy="125" r="9"/>
+  <circle class="an" cx="180" cy="170" r="9"/>
+  <circle class="an" cx="620" cy="150" r="9"/>
+  <text class="lbl" x="330" y="104">Analyte</text>
+
+  <!-- Binding arrow -->
+  <line class="arr" x1="338" y1="136" x2="368" y2="178"/>
+
+  <!-- Legend -->
+  <line class="div" x1="16" y1="388" x2="704" y2="388"/>
+
+  <path class="ab" d="M30 418 L30 404 M30 404 L22 394 M30 404 L38 394"/>
+  <text class="lg" x="52" y="410">Antibody (bioreceptor)</text>
+
+  <circle class="an" cx="290" cy="403" r="8"/>
+  <text class="lg" x="308" y="410">Analyte</text>
+
+  <line class="arr" x1="420" y1="403" x2="452" y2="403"/>
+  <text class="lg" x="464" y="410">Analyte binding</text>
+
+  <line class="wire" x1="22" y1="436" x2="46" y2="436"/>
+  <text class="lg" x="56" y="441">Nanomaterial network</text>
+
+  <circle class="np" cx="290" cy="436" r="7"/>
+  <text class="lg" x="308" y="441">Nanoparticles</text>
+
+  <rect class="side" x="428" y="428" width="30" height="14" rx="2"/>
+  <text class="lg" x="470" y="441">Substrate</text>
+
+</svg>
+        
+
+<h3>What Does Successful Immobilization Mean?</h3>
+
+<p>
+A useful receptor <strong>stays at the sensing surface</strong> and can <strong>still recognize its target</strong>. Immobilization is therefore judged by three separate questions: presence, retention, and function.
+</p>
+
+<h4>Presence</h4>
+
+<p>
+<em>Can we detect material consistent with the receptor after washing?</em>
+</p>
+
+<p>
+This only asks whether something that matches the receptor is found on the surface once loosely held material has been rinsed away. It does not say how much is there or whether it still works.
+</p>
+
+<h4>Retention</h4>
+
+<p>
+<em>Does the receptor remain after a defined wash? How much remains without the coupling reagents?</em>
+</p>
+
+<ul>
+    <li>The wash must be <strong>defined</strong> (the same conditions each time), so that results can be compared.</li>
+    <li>A control prepared <strong>without the coupling reagents</strong> shows how much receptor stays on the surface by simple adsorption alone. The difference from the fully coupled surface indicates how much is actually held by the immobilization chemistry.</li>
+</ul>
+
+<h4>Function</h4>
+
+<p>
+<em>Does the washed sensor respond more to its target than to an unrelated molecule?</em>
+</p>
+
+<p>
+This tests whether the immobilized receptor is still <strong>active and selective</strong>. A receptor can be present and retained yet lose its binding ability, for example through denaturation or a poor orientation. Function is therefore checked by comparing the response to the target with the response to an unrelated molecule.
+</p>
+
+<p>
+<strong>Key point:</strong> a single measurement can answer one of these three questions without answering the other two. Detecting the receptor (presence) does not prove it is retained, and neither proves that it still recognizes its target (function).
+</p>
+
+<h3>How Can a Nanomaterial Make the Signal Larger?</h3>
+
+<p>
+The first step is to <strong>identify what the instrument will measure</strong>. The nanomaterial only helps if it acts on that specific measured quantity, so each material below is paired with the signal it enhances.
+</p>
+
+<style>
+  .tbl-nanomaterial-signal { width: 100%; border-collapse: collapse; margin: 1.25rem 0; background: transparent; color: var(--text); }
+  .tbl-nanomaterial-signal th,
+  .tbl-nanomaterial-signal td { border: 1px solid var(--rule); padding: 0.5rem 0.65rem; text-align: left; vertical-align: top; background: transparent; color: var(--text); }
+  .tbl-nanomaterial-signal thead th { background: var(--code-bg); font-weight: 700; }
+  .tbl-nanomaterial-signal tbody th { background: var(--code-bg); font-weight: 700; }
+</style>
+
+<table class="tbl-nanomaterial-signal">
+  <thead>
+    <tr>
+      <th>Nanomaterial</th>
+      <th>Role in a biosensor</th>
+      <th>Measured signal</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Carbon nanotubes</th>
+      <td>A connected film can expose more electroactive area.</td>
+      <td>Redox-probe current</td>
+    </tr>
+    <tr>
+      <th scope="row">Gold nanoparticles</th>
+      <td>Captured gold labels absorb and scatter light.</td>
+      <td>Test-line intensity</td>
+    </tr>
+    <tr>
+      <th scope="row">Magnetite (\(\mathrm{Fe_3O_4}\))</th>
+      <td>A captured particle can catalyse many dye reactions.</td>
+      <td>Absorbance of coloured product</td>
+    </tr>
+    <tr>
+      <th scope="row">Gold nanogaps</th>
+      <td>A strong local field can amplify Raman scattering from a nearby reporter.</td>
+      <td>Raman peak intensity</td>
+    </tr>
+  </tbody>
+</table>
+
+<h4>How Each Material Enlarges the Signal</h4>
+
+<ul>
+    <li>
+        <strong>Carbon nanotubes (electrochemical):</strong> a connected nanotube film exposes more electroactive area at the electrode, so more redox-probe molecules can exchange electrons and the measured current increases.
+    </li>
+    <li>
+        <strong>Gold nanoparticles (optical):</strong> gold labels that are captured at the test line absorb and scatter light, so the line intensity depends on how many labels have been captured.
+    </li>
+    <li>
+        <strong>Magnetite, \(\mathrm{Fe_3O_4}\) (colorimetric):</strong> one captured particle can catalyse many dye reactions. A single capture event therefore produces many molecules of coloured product, and the absorbance of that product is measured.
+    </li>
+    <li>
+        <strong>Gold nanogaps (Raman):</strong> the narrow gap between gold surfaces concentrates the local electromagnetic field. A reporter molecule sitting nearby has its Raman scattering amplified, and the Raman peak intensity is read out.
+    </li>
+</ul>
+
+<p>
+In every case the enhancement acts on a <em>different</em> measured quantity (current, light intensity, absorbance, or Raman intensity). This is why the measurement must be chosen before judging what the nanomaterial contributes.
+</p>
+
+<p>
+<strong>Key point:</strong> more signal from the material alone does not establish better detection of the target. A larger signal may also come from the material itself, so it has to be shown that the extra signal depends on the target being present.
+</p>
+
+<h3>How Is the Example Antibody Electrode Built?</h3>
+
+<p>
+The example electrode is a <strong>glassy carbon electrode</strong> that carries <strong>gold particles on carboxylated multiwalled carbon nanotubes</strong>. The antibody (the bioreceptor) is attached to the nanotubes through a covalent coupling reaction.
+</p>
+
+<h4>Coupling Chemistry</h4>
+
+<ul>
+    <li><strong>Activation:</strong> EDC and NHS activate the carboxyl groups (\(\mathrm{COOH}\)) on the nanotubes and convert them into an <strong>activated ester</strong>, \(\mathrm{C(O){-}O{-}NHS}\).</li>
+    <li><strong>Coupling:</strong> an accessible primary amine (\(\mathrm{R{-}NH_2}\)) on the antibody reacts with the activated ester and forms an <strong>amide bond</strong>, \(\mathrm{C(O){-}NH{-}antibody}\).</li>
+    <li><strong>Wash before blocking:</strong> washing removes loosely held reagents and antibody before the blocker is added.</li>
+</ul>
+
+<p>
+An antibody has several amines that could react. Attachment through <strong>different amines</strong> can leave antibodies facing <strong>different directions</strong>, so some binding sites may point toward the surface and be less able to capture the target. This is a reason to test function and not only presence.
+</p>
+
+<svg id="svg-antibody-coupling-route" viewBox="0 0 720 440" width="100%" role="img"
+     aria-label="Proposed EDC/NHS coupling route on a carboxylated nanotube: carboxyl group, activated ester, amide linkage to an antibody"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-antibody-coupling-route { --c-orange: #b45309; --c-teal: #0f766e; }
+    @media (prefers-color-scheme: dark) {
+      #svg-antibody-coupling-route { --c-orange: #f0a35e; --c-teal: #5eead4; }
+    }
+    #svg-antibody-coupling-route .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-antibody-coupling-route .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-antibody-coupling-route .lg { font: 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: start; }
+    #svg-antibody-coupling-route .tx { font: 17px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-antibody-coupling-route .txa { font: 700 17px "Times New Roman", Times, serif; fill: var(--accent); text-anchor: middle; }
+    #svg-antibody-coupling-route .tube { stroke: var(--text); stroke-width: 8; stroke-linecap: round; fill: none; }
+    #svg-antibody-coupling-route .bond { stroke: var(--text); stroke-width: 2.5; stroke-linecap: round; fill: none; }
+    #svg-antibody-coupling-route .ab { stroke: var(--accent); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    #svg-antibody-coupling-route .arr { stroke: var(--link); stroke-width: 2; stroke-linecap: round; fill: none; marker-end: url(#svg-antibody-coupling-route-head); }
+    #svg-antibody-coupling-route .head { fill: var(--link); }
+    #svg-antibody-coupling-route .div { stroke: var(--rule); stroke-width: 1; }
+    #svg-antibody-coupling-route .lbl {
+      width: 100%; height: 100%; display: flex; align-items: center;
+      justify-content: center; font: 700 17px/1 "Times New Roman", Times, serif;
+      color: var(--text); white-space: nowrap;
+    }
+    #svg-antibody-coupling-route .lbl.s1 { color: var(--text); }
+    #svg-antibody-coupling-route .lbl.s2 { color: var(--c-orange); }
+    #svg-antibody-coupling-route .lbl.s3 { color: var(--c-teal); }
+    #svg-antibody-coupling-route .lbl.rg { font-weight: 400; color: var(--link); }
+  </style>
+
+  <defs>
+    <marker id="svg-antibody-coupling-route-head" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto">
+      <path class="head" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+  </defs>
+
+  <text class="ttl" x="360" y="28">Antibody coupling on a carboxylated nanotube</text>
+  <text class="cap" x="360" y="48">Schematic</text>
+
+  <!-- Stage 1: carboxyl group -->
+  <line class="tube" x1="25" y1="270" x2="145" y2="270"/>
+  <line class="bond" x1="85" y1="270" x2="85" y2="224"/>
+  <foreignObject x="25" y="194" width="120" height="28" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl s1">\( \mathrm{COOH} \)</div>
+  </foreignObject>
+  <text class="cap" x="85" y="312">Carboxyl group</text>
+  <text class="cap" x="85" y="330">on a nanotube</text>
+
+  <!-- Arrow 1 -->
+  <text class="tx" x="215" y="186">EDC + NHS</text>
+  <line class="arr" x1="145" y1="208" x2="285" y2="208"/>
+  <text class="cap" x="215" y="236">activation</text>
+
+  <!-- Stage 2: activated ester -->
+  <line class="tube" x1="300" y1="270" x2="420" y2="270"/>
+  <line class="bond" x1="360" y1="270" x2="360" y2="224"/>
+  <foreignObject x="295" y="194" width="130" height="28" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl s2">\( \mathrm{C(O){-}O{-}NHS} \)</div>
+  </foreignObject>
+  <text class="cap" x="360" y="312">Activated ester</text>
+
+  <!-- Arrow 2 -->
+  <foreignObject x="453" y="168" width="100" height="28" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl rg">\( \mathrm{R{-}NH_2} \)</div>
+  </foreignObject>
+  <line class="arr" x1="435" y1="208" x2="572" y2="208"/>
+  <text class="cap" x="503" y="236">primary amine</text>
+
+  <!-- Stage 3: amide linkage to antibody -->
+  <line class="tube" x1="575" y1="270" x2="695" y2="270"/>
+  <line class="bond" x1="635" y1="270" x2="635" y2="224"/>
+  <foreignObject x="580" y="194" width="110" height="28" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl s3">\( \mathrm{C(O){-}NH} \)</div>
+  </foreignObject>
+  <path class="ab" d="M635 192 L635 150 M635 150 L612 118 M635 150 L658 118"/>
+  <text class="txa" x="635" y="100">Antibody</text>
+  <text class="cap" x="635" y="312">Amide linkage to</text>
+  <text class="cap" x="635" y="330">an antibody amine</text>
+
+  <!-- Legend -->
+  <line class="div" x1="16" y1="356" x2="704" y2="356"/>
+  <line class="tube" x1="26" y1="384" x2="54" y2="384"/>
+  <text class="lg" x="68" y="390">Carboxylated nanotube</text>
+  <path class="ab" d="M290 392 L290 382 M290 382 L283 374 M290 382 L297 374"/>
+  <text class="lg" x="308" y="390">Antibody</text>
+
+  <text class="cap" x="360" y="424">Proposed coupling route on a carboxylated nanotube.</text>
+
+</svg>
+
+<h3>Which Controls Should We Keep During Fabrication?</h3>
+
+<p>
+Prepare the electrodes <strong>in parallel</strong>, and <strong>match incubation times, buffers and washes</strong> across all of them. Then any difference between specimens comes from the one thing that was changed. Each specimen below answers a different question about where the signal or the material comes from.
+</p>
+
+<style>
+  .tbl-fabrication-controls { width: 100%; border-collapse: collapse; margin: 1.25rem 0; background: transparent; color: var(--text); }
+  .tbl-fabrication-controls th,
+  .tbl-fabrication-controls td { border: 1px solid var(--rule); padding: 0.5rem 0.65rem; text-align: left; vertical-align: top; background: transparent; color: var(--text); }
+  .tbl-fabrication-controls thead th { background: var(--code-bg); font-weight: 700; }
+  .tbl-fabrication-controls tbody th { background: var(--code-bg); font-weight: 700; }
+</style>
+
+<table class="tbl-fabrication-controls">
+  <thead>
+    <tr>
+      <th>Specimen</th>
+      <th>What this comparison tells us</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Bare electrode and nanomaterial alone</th>
+      <td>Which signals come from the electrode and its coating?</td>
+    </tr>
+    <tr>
+      <th scope="row">Activation reagents, no antibody</th>
+      <td>How much background do the reagents or handling leave?</td>
+    </tr>
+    <tr>
+      <th scope="row">Antibody, no EDC/NHS activation</th>
+      <td>How much antibody can remain by adsorption alone?</td>
+    </tr>
+    <tr>
+      <th scope="row">Activated surface plus antibody, washed</th>
+      <td>What additional material remains before the blocker is added?</td>
+    </tr>
+    <tr>
+      <th scope="row">Blocked surface, no capture antibody</th>
+      <td>How much signal comes from blocker or nonspecific target binding?</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>
+Reading the table from top to bottom follows the build order. The first two rows show what is already on the surface <em>before</em> any antibody is present. The third row (no activation) corresponds to the retention control for immobilization, because it shows how much antibody sticks without the covalent chemistry. The last row checks whether the blocked surface gives a signal even without the capture antibody.
+</p>
+
+<p>
+<strong>Key point:</strong> use <strong>independently prepared electrodes</strong> to assess variability. Several spots on one electrode answer a different question, because they only reflect variation within a single electrode and not the variability between separately fabricated sensors.
+</p>
+
+<h3>Can We Use the Same Specimen for Every Instrument?</h3>
+
+<p>
+<strong>Keep some finished sensors hydrated for binding tests.</strong> <strong>Prepare separate specimens for structural measurements.</strong> A hydrated sensor is needed to test binding. Several structural techniques need a specimen of a particular form, such as a thin film, a dry grid or a powder.
+</p>
+
+<style>
+  .tbl-specimen-instruments { width: 100%; border-collapse: collapse; margin: 1.25rem 0; background: transparent; color: var(--text); }
+  .tbl-specimen-instruments th,
+  .tbl-specimen-instruments td { border: 1px solid var(--rule); padding: 0.5rem 0.65rem; text-align: left; vertical-align: top; background: transparent; color: var(--text); }
+  .tbl-specimen-instruments thead th { background: var(--code-bg); font-weight: 700; }
+  .tbl-specimen-instruments tbody th { background: var(--code-bg); font-weight: 700; }
+</style>
+
+<table class="tbl-specimen-instruments">
+  <thead>
+    <tr>
+      <th>Specimen</th>
+      <th>Best use</th>
+      <th>What it represents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Coated electrode</th>
+      <td>SEM, XPS or Raman when geometry allows</td>
+      <td>The sampled area of the actual device</td>
+    </tr>
+    <tr>
+      <th scope="row">Flat witness surface</th>
+      <td>ATR film in contact with a suitable crystal, or surface spectroscopy</td>
+      <td>A model surface prepared by the same chemistry</td>
+    </tr>
+    <tr>
+      <th scope="row">Thin grid specimen</th>
+      <td>TEM of a dispersed coating or a prepared cross-section</td>
+      <td>Only the material or cross-section on the grid</td>
+    </tr>
+    <tr>
+      <th scope="row">Powder or sufficiently thick film</th>
+      <td>XRD comparison with a phase reference</td>
+      <td>Crystalline components in the illuminated volume</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>
+<strong>Key point:</strong> document where each specimen came from. A grid made from stock powder cannot verify the finished electrode, because it only represents the powder and not the fabricated device.
+</p>
+
+<h3>What Does FTIR Measure?</h3>
+
+<p>
+<strong>Fourier transform infrared (FTIR) spectroscopy measures which infrared frequencies a sample absorbs.</strong>
+</p>
+
+<ul>
+    <li>A vibration absorbs IR light only when it <strong>changes the molecule’s dipole moment</strong>.</li>
+    <li>The carbonyl group (\(\mathrm{C{=}O}\)) shown below can stretch as it absorbs light of the right frequency.</li>
+    <li>The instrument converts an <strong>interferogram</strong> into a spectrum of <strong>absorbance versus wavenumber</strong> (\(\mathrm{cm^{-1}}\)).</li>
+</ul>
+
+<svg id="svg-ftir-carbonyl-stretch" viewBox="0 0 720 290" width="100%" role="img"
+     aria-label="Infrared light absorbed by a carbonyl C=O group, which stretches"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-ftir-carbonyl-stretch { --c-teal: #0f766e; }
+    @media (prefers-color-scheme: dark) {
+      #svg-ftir-carbonyl-stretch { --c-teal: #5eead4; }
+    }
+    #svg-ftir-carbonyl-stretch .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-ftir-carbonyl-stretch .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-ftir-carbonyl-stretch .tx { font: 17px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-ftir-carbonyl-stretch .irl { font: 17px "Times New Roman", Times, serif; fill: var(--c-teal); text-anchor: middle; }
+    #svg-ftir-carbonyl-stretch .atom { font: 700 20px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-ftir-carbonyl-stretch .wave { stroke: var(--c-teal); stroke-width: 2.5; stroke-linecap: round; fill: none; }
+    #svg-ftir-carbonyl-stretch .ir { stroke: var(--c-teal); stroke-width: 2.5; stroke-linecap: round; fill: none; marker-end: url(#svg-ftir-carbonyl-stretch-headt); }
+    #svg-ftir-carbonyl-stretch .carbon { fill: var(--text); fill-opacity: 0.15; stroke: var(--text); stroke-width: 2; }
+    #svg-ftir-carbonyl-stretch .oxygen { fill: var(--accent); fill-opacity: 0.18; stroke: var(--accent); stroke-width: 2; }
+    #svg-ftir-carbonyl-stretch .bond { stroke: var(--text); stroke-width: 2.5; stroke-linecap: round; fill: none; }
+    #svg-ftir-carbonyl-stretch .str { stroke: var(--text); stroke-width: 2.5; stroke-linecap: round; fill: none; marker-end: url(#svg-ftir-carbonyl-stretch-head); }
+    #svg-ftir-carbonyl-stretch .head { fill: var(--text); }
+    #svg-ftir-carbonyl-stretch .headt { fill: var(--c-teal); }
+  </style>
+
+  <defs>
+    <marker id="svg-ftir-carbonyl-stretch-head" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto">
+      <path class="head" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+    <marker id="svg-ftir-carbonyl-stretch-headt" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto">
+      <path class="headt" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+  </defs>
+
+  <text class="ttl" x="360" y="28">IR absorption by a carbonyl stretch</text>
+
+  <!-- Infrared light -->
+  <text class="irl" x="120" y="92">Infrared light</text>
+  <path class="wave" d="M40 130 q10 -16 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/>
+  <line class="ir" x1="206" y1="130" x2="256" y2="130"/>
+
+  <!-- C=O group -->
+  <line class="bond" x1="428" y1="123" x2="512" y2="123"/>
+  <line class="bond" x1="428" y1="137" x2="512" y2="137"/>
+  <circle class="carbon" cx="400" cy="130" r="28"/>
+  <circle class="oxygen" cx="540" cy="130" r="28"/>
+  <text class="atom" x="400" y="137">C</text>
+  <text class="atom" x="540" y="137">O</text>
+
+  <!-- Stretching arrows -->
+  <line class="str" x1="412" y1="196" x2="372" y2="196"/>
+  <line class="str" x1="528" y1="196" x2="568" y2="196"/>
+  <text class="tx" x="470" y="238">Carbonyl stretching vibration</text>
+
+  <text class="cap" x="360" y="272">Schematic. A carbonyl stretch is one vibration in a protein’s infrared spectrum.</text>
+
+</svg>
+
+<h3>How Does ATR Probe a Coating?</h3>
+
+<p>
+<strong>Attenuated total reflection (ATR)</strong> uses light that is reflected inside a <strong>high-index crystal</strong>.
+</p>
+
+<ul>
+    <li>An <strong>evanescent field</strong> extends into the sample that touches the crystal.</li>
+    <li>Absorption in this region <strong>weakens the reflected IR light</strong>, and the weakening is what the instrument records.</li>
+    <li>A thin protein layer can give a weak signal. Use a <strong>matched background</strong> and <strong>comparable contact, hydration and sample loading</strong>.</li>
+</ul>
+
+<svg id="svg-atr-evanescent-field" viewBox="0 0 720 346" width="100%" role="img"
+     aria-label="ATR: IR light reflects inside a high-index crystal and an evanescent field probes the sample film"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-atr-evanescent-field { --c-teal: #0f766e; --c-orange: #b45309; }
+    @media (prefers-color-scheme: dark) {
+      #svg-atr-evanescent-field { --c-teal: #5eead4; --c-orange: #f0a35e; }
+    }
+    #svg-atr-evanescent-field .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-atr-evanescent-field .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-atr-evanescent-field .tx { font: 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-atr-evanescent-field .tt { font: 16px "Times New Roman", Times, serif; fill: var(--c-teal); text-anchor: middle; }
+    #svg-atr-evanescent-field .to { font: 16px "Times New Roman", Times, serif; fill: var(--c-orange); text-anchor: middle; }
+    #svg-atr-evanescent-field .crystal { fill: var(--link); fill-opacity: 0.1; stroke: var(--text); stroke-width: 2; stroke-linejoin: round; }
+    #svg-atr-evanescent-field .film { fill: var(--c-teal); }
+    #svg-atr-evanescent-field .ev1 { fill: var(--c-teal); fill-opacity: 0.08; stroke: var(--c-teal); stroke-width: 1.5; stroke-dasharray: 5 4; }
+    #svg-atr-evanescent-field .ev2 { fill: var(--c-teal); fill-opacity: 0.12; }
+    #svg-atr-evanescent-field .ev3 { fill: var(--c-teal); fill-opacity: 0.18; }
+    #svg-atr-evanescent-field .beam { stroke: var(--c-orange); stroke-width: 2.5; stroke-linecap: round; fill: none; marker-end: url(#svg-atr-evanescent-field-head); }
+    #svg-atr-evanescent-field .lead { stroke: var(--muted); stroke-width: 1.5; stroke-linecap: round; fill: none; }
+    #svg-atr-evanescent-field .heado { fill: var(--c-orange); }
+  </style>
+
+  <defs>
+    <marker id="svg-atr-evanescent-field-head" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto">
+      <path class="heado" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+  </defs>
+
+  <text class="ttl" x="360" y="28">ATR: probing a coating with the evanescent field</text>
+
+  <!-- Crystal -->
+  <polygon class="crystal" points="190,202 530,202 630,310 90,310"/>
+
+  <!-- Evanescent field -->
+  <ellipse class="ev1" cx="360" cy="200" rx="90" ry="40"/>
+  <ellipse class="ev2" cx="360" cy="200" rx="62" ry="28"/>
+  <ellipse class="ev3" cx="360" cy="200" rx="36" ry="16"/>
+
+  <!-- Sample film -->
+  <rect class="film" x="190" y="194" width="340" height="8"/>
+
+  <!-- IR beams -->
+  <line class="beam" x1="126" y1="270" x2="358" y2="203"/>
+  <line class="beam" x1="362" y1="203" x2="594" y2="270"/>
+
+  <!-- Labels -->
+  <text class="tt" x="232" y="176">Sample film</text>
+  <text class="tt" x="600" y="120">Evanescent field</text>
+  <line class="lead" x1="560" y1="130" x2="440" y2="186"/>
+  <text class="to" x="200" y="290">IR in</text>
+  <text class="to" x="520" y="290">IR out</text>
+  <text class="tx" x="360" y="292">High-index ATR crystal</text>
+
+  <text class="cap" x="360" y="334">Schematic</text>
+
+</svg>
+
+<h3>Which FTIR Bands Suggest a Protein Layer?</h3>
+
+<p>
+Look for <strong>amide I near \(1650\ \mathrm{cm^{-1}}\)</strong> and <strong>amide II near \(1540\ \mathrm{cm^{-1}}\)</strong> after the wash.
+</p>
+
+<ul>
+    <li><strong>Amide I</strong> mainly reflects peptide \(\mathrm{C{=}O}\) stretching.</li>
+    <li><strong>Amide II</strong> combines \(\mathrm{N{-}H}\) bending and \(\mathrm{C{-}N}\) stretching.</li>
+    <li>Compare the antibody-treated surface with the <strong>no-antibody control</strong> before adding a protein blocker.</li>
+    <li>Water can overlap amide I.</li>
+</ul>
+
+<svg id="svg-ftir-amide-bands" viewBox="0 0 720 398" width="100%" role="img"
+     aria-label="Schematic FTIR spectra: amide I and amide II bands appear after antibody and wash, and are absent in the no-antibody control"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-ftir-amide-bands { --c-teal: #0f766e; }
+    @media (prefers-color-scheme: dark) {
+      #svg-ftir-amide-bands { --c-teal: #5eead4; }
+    }
+    #svg-ftir-amide-bands .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-ftir-amide-bands .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-ftir-amide-bands .tick { font: 14px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-ftir-amide-bands .tx { font: 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-ftir-amide-bands .lg { font: 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: start; }
+    #svg-ftir-amide-bands .axis { stroke: var(--text); stroke-width: 1.5; stroke-linecap: round; fill: none; }
+    #svg-ftir-amide-bands .tk { stroke: var(--text); stroke-width: 1.2; stroke-linecap: round; }
+    #svg-ftir-amide-bands .sol { stroke: var(--c-teal); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    #svg-ftir-amide-bands .dsh { stroke: var(--text); stroke-width: 2; stroke-dasharray: 6 4; stroke-linecap: round; fill: none; }
+    #svg-ftir-amide-bands .lead { stroke: var(--muted); stroke-width: 1.5; stroke-linecap: round; fill: none; }
+    #svg-ftir-amide-bands .lbl {
+      width: 100%; height: 100%; display: flex; align-items: center;
+      justify-content: center; font: 16px/1 "Times New Roman", Times, serif;
+      color: var(--text); white-space: nowrap;
+    }
+  </style>
+
+  <text class="ttl" x="360" y="28">Amide bands of a protein layer</text>
+
+  <!-- Legend -->
+  <line class="sol" x1="420" y1="66" x2="452" y2="66"/>
+  <text class="lg" x="462" y="72">After antibody and wash</text>
+  <line class="dsh" x1="420" y1="90" x2="452" y2="90"/>
+  <text class="lg" x="462" y="96">No-antibody control</text>
+
+  <!-- Axes -->
+  <line class="axis" x1="90" y1="56" x2="90" y2="300"/>
+  <line class="axis" x1="90" y1="300" x2="680" y2="300"/>
+
+  <!-- Ticks (wavenumber decreases to the right) -->
+  <line class="tk" x1="90" y1="300" x2="90" y2="306"/>
+  <line class="tk" x1="174" y1="300" x2="174" y2="306"/>
+  <line class="tk" x1="259" y1="300" x2="259" y2="306"/>
+  <line class="tk" x1="343" y1="300" x2="343" y2="306"/>
+  <line class="tk" x1="427" y1="300" x2="427" y2="306"/>
+  <line class="tk" x1="511" y1="300" x2="511" y2="306"/>
+  <line class="tk" x1="596" y1="300" x2="596" y2="306"/>
+  <line class="tk" x1="680" y1="300" x2="680" y2="306"/>
+  <text class="tick" x="90" y="324">1800</text>
+  <text class="tick" x="174" y="324">1750</text>
+  <text class="tick" x="259" y="324">1700</text>
+  <text class="tick" x="343" y="324">1650</text>
+  <text class="tick" x="427" y="324">1600</text>
+  <text class="tick" x="511" y="324">1550</text>
+  <text class="tick" x="596" y="324">1500</text>
+  <text class="tick" x="680" y="324">1450</text>
+
+  <!-- Axis titles -->
+  <foreignObject x="285" y="334" width="200" height="28" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl">Wavenumber (\( \mathrm{cm^{-1}} \))</div>
+  </foreignObject>
+  <text class="tx" x="36" y="178" transform="rotate(-90 36 178)">Absorbance (a.u.)</text>
+
+  <!-- Spectra -->
+  <path class="dsh" d="M90 291 L250 291 C320 291 380 290 430 288 C470 286 500 286 530 288 C560 290 590 291 680 291"/>
+  <path class="sol" d="M90 288 L253 288 C293 288 308 130 343 130 C378 130 393 288 433 288 L458 288 C493 288 503 208 528 208 C553 208 563 288 598 288 L680 288"/>
+
+  <!-- Band labels -->
+  <text class="tx" x="343" y="112">Amide I</text>
+  <text class="tx" x="610" y="172">Amide II</text>
+  <line class="lead" x1="590" y1="178" x2="536" y2="212"/>
+
+  <text class="cap" x="360" y="384">Schematic. Peak positions vary with protein structure and sample conditions.</text>
+
+</svg>
+
+<h3>Can an Amide Band Identify the Capture Antibody?</h3>
+
+<p>
+Suppose the bands appear <strong>only after blocking with bovine serum albumin (BSA)</strong>.
+</p>
+
+<h4>What Can We Say?</h4>
+
+<p>
+The surface contains <strong>protein-like material</strong> after blocking. BSA itself can account for the bands, because the amide bands come from the peptide backbone that every protein has. They do not distinguish the capture antibody from BSA.
+</p>
+
+<h4>What Is Missing?</h4>
+
+<p>
+Measure the <strong>washed sensor before blocking</strong> and compare it with the <strong>activation-only</strong> and <strong>no-activation</strong> controls.
+</p>
+
+<p>
+<strong>Key point:</strong> use a <strong>target-binding assay</strong> to test whether the capture antibody is accessible. FTIR can suggest that protein is present, but it cannot show that the antibody still recognizes its target.
+</p>
+
+<h3>How Does SEM Form an Image?</h3>
+
+<p>
+<strong>Scanning electron microscopy (SEM)</strong> scans a focused electron beam across the specimen.
+</p>
+
+<ul>
+    <li>A detector collects signals from <strong>each beam position</strong>, and the image is built up point by point.</li>
+    <li><strong>Secondary electrons</strong> give contrast that is sensitive to <strong>surface shape</strong>.</li>
+    <li>Use SEM to inspect <strong>coverage, bundles, cracks and aggregates</strong> on the coated electrode.</li>
+    <li>Brightness also depends on imaging conditions.</li>
+</ul>
+
+<svg id="svg-sem-image-formation" viewBox="0 0 720 416" width="100%" role="img"
+     aria-label="SEM: a focused electron beam hits the coated electrode surface and a detector collects secondary electrons"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-sem-image-formation { --c-teal: #0f766e; }
+    @media (prefers-color-scheme: dark) {
+      #svg-sem-image-formation { --c-teal: #5eead4; }
+    }
+    #svg-sem-image-formation .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-sem-image-formation .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-sem-image-formation .tx { font: 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-sem-image-formation .txe { font: 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: end; }
+    #svg-sem-image-formation .tl { font: 16px "Times New Roman", Times, serif; fill: var(--link); text-anchor: middle; }
+    #svg-sem-image-formation .tt { font: 16px "Times New Roman", Times, serif; fill: var(--c-teal); text-anchor: middle; }
+    #svg-sem-image-formation .box { fill: none; stroke: var(--text); stroke-width: 1.5; }
+    #svg-sem-image-formation .beam { stroke: var(--link); stroke-width: 2.5; stroke-linecap: round; fill: none; marker-end: url(#svg-sem-image-formation-head); }
+    #svg-sem-image-formation .lens { stroke: var(--text); stroke-width: 5; stroke-linecap: round; fill: none; }
+    #svg-sem-image-formation .scan { stroke: var(--link); stroke-width: 2; stroke-dasharray: 5 4; stroke-linecap: round; fill: none; marker-start: url(#svg-sem-image-formation-head); marker-end: url(#svg-sem-image-formation-head); }
+    #svg-sem-image-formation .sig { stroke: var(--c-teal); stroke-width: 2.5; stroke-linecap: round; fill: none; marker-end: url(#svg-sem-image-formation-headt); }
+    #svg-sem-image-formation .spec { fill: var(--link); fill-opacity: 0.12; stroke: var(--text); stroke-width: 2; stroke-linejoin: round; }
+    #svg-sem-image-formation .head { fill: var(--link); }
+    #svg-sem-image-formation .headt { fill: var(--c-teal); }
+  </style>
+
+  <defs>
+    <marker id="svg-sem-image-formation-head" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path class="head" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+    <marker id="svg-sem-image-formation-headt" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto">
+      <path class="headt" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+  </defs>
+
+  <text class="ttl" x="360" y="28">SEM: a focused beam scanned across the specimen</text>
+
+  <!-- Source -->
+  <rect class="box" x="260" y="56" width="180" height="34" rx="3"/>
+  <text class="tx" x="350" y="79">Electron source</text>
+
+  <!-- Beam and lenses -->
+  <line class="beam" x1="350" y1="90" x2="350" y2="278"/>
+  <line class="lens" x1="300" y1="140" x2="330" y2="140"/>
+  <line class="lens" x1="370" y1="140" x2="400" y2="140"/>
+  <line class="lens" x1="300" y1="158" x2="330" y2="158"/>
+  <line class="lens" x1="370" y1="158" x2="400" y2="158"/>
+  <text class="txe" x="288" y="154">Focusing lenses</text>
+
+  <!-- Raster scan -->
+  <text class="tl" x="150" y="228">Raster scan</text>
+  <line class="scan" x1="110" y1="246" x2="190" y2="246"/>
+
+  <!-- Detector and signals -->
+  <rect class="box" x="490" y="170" width="120" height="34" rx="3"/>
+  <text class="tx" x="550" y="193">Detector</text>
+  <line class="sig" x1="358" y1="282" x2="497" y2="209"/>
+  <line class="sig" x1="370" y1="288" x2="511" y2="215"/>
+  <text class="tt" x="540" y="264">Secondary electrons</text>
+
+  <!-- Specimen -->
+  <polygon class="spec" points="110,345 110,314 200,300 270,298 312,308 350,283 392,302 450,312 520,298 590,302 590,345"/>
+  <text class="tx" x="350" y="372">Coated electrode surface</text>
+
+  <text class="cap" x="360" y="402">Schematic. One scan position is shown. A complete raster produces the image.</text>
+
+</svg>
+
+<h3>What Can We See in This SEM Image?</h3>
+
+<p>
+<strong>The carboxylated nanotubes form bundles that cross and overlap.</strong>
+</p>
+
+<ul>
+    <li>Use the <strong>200 nm scale bar</strong> to judge feature size.</li>
+    <li>Inspect <strong>several fields</strong> before describing a coating as uniform.</li>
+    <li>The texture of a nanotube network <strong>cannot tell us which antibody is present</strong> or whether its binding sites remain accessible.</li>
+</ul>
+
+<figure style="text-align:center;">
+    <img src="../img/sem-carboxylated-nanotubes.png" alt="SEM image of carboxylated nanotubes forming bundles that cross and overlap, with a 200 nm scale bar" width="400">
+    <figcaption><strong>Fig 1</strong> SEM image of carboxylated nanotube bundles. Published SEM image: Wang, Han &amp; Zhang (2023), Fig. 1A, cropped. Original scale bar retained.</figcaption>
+</figure>
+
+<h3>Size and Morphology of Nanocarrier</h3>
+
+<h4>Transmission Electron Microscopy (TEM)</h4>
+
+<p>
+In TEM the electron beam passes <strong>through</strong> the sample. The beam is shaped by the condenser lenses and condenser aperture, and it then crosses the sample. The objective lens forms the first image, and the intermediate and projective lenses magnify it onto a fluorescent screen.
+</p>
+
+<svg id="svg-tem-column" viewBox="0 0 720 520" width="100%" role="img"
+     aria-label="TEM column: electron source, condenser lenses, condenser aperture, sample, objective lens, apertures, intermediate and projective lenses, fluorescent screen"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-tem-column .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-tem-column .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-tem-column .tx { font: 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: start; }
+    #svg-tem-column .tsm { font: 700 16px "Times New Roman", Times, serif; fill: var(--accent); text-anchor: start; }
+    #svg-tem-column .beam { fill: var(--link); fill-opacity: 0.12; stroke: var(--link); stroke-width: 1.2; stroke-linejoin: round; }
+    #svg-tem-column .bar { stroke: var(--muted); stroke-width: 7; stroke-linecap: butt; fill: none; }
+    #svg-tem-column .src { fill: var(--muted); fill-opacity: 0.3; stroke: var(--text); stroke-width: 1.5; stroke-linejoin: round; }
+    #svg-tem-column .smp { stroke: var(--accent); stroke-width: 5; stroke-linecap: round; fill: none; }
+    #svg-tem-column .scr { stroke: var(--text); stroke-width: 4; stroke-linecap: round; fill: none; }
+    #svg-tem-column .lead { stroke: var(--rule); stroke-width: 1.2; stroke-linecap: round; fill: none; }
+    #svg-tem-column .brk { stroke: var(--text); stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+  </style>
+
+  <text class="ttl" x="360" y="26">TEM column</text>
+
+  <!-- Electron beam envelope -->
+  <polygon class="beam" points="300,56 256,95 262,120 288,160 287,215 258,252 280,292 293,320 272,362 284,386 296,410 272,428 232,480 368,480 328,428 304,410 316,386 328,362 307,320 320,292 342,252 313,215 312,160 338,120 344,95"/>
+
+  <!-- Electron source -->
+  <polygon class="src" points="290,36 310,36 314,56 286,56"/>
+  <line class="lead" x1="318" y1="50" x2="414" y2="50"/>
+  <text class="tx" x="422" y="55">Electron source</text>
+
+  <!-- Condenser lenses -->
+  <line class="bar" x1="205" y1="95" x2="245" y2="95"/>
+  <line class="bar" x1="355" y1="95" x2="395" y2="95"/>
+  <line class="bar" x1="205" y1="120" x2="245" y2="120"/>
+  <line class="bar" x1="355" y1="120" x2="395" y2="120"/>
+  <path class="brk" d="M402 95 H410 V120 H402"/>
+  <line class="lead" x1="410" y1="107.5" x2="416" y2="107.5"/>
+  <text class="tx" x="422" y="113">Condenser lenses</text>
+
+  <!-- Condenser aperture -->
+  <line class="bar" x1="215" y1="160" x2="280" y2="160"/>
+  <line class="bar" x1="320" y1="160" x2="385" y2="160"/>
+  <line class="lead" x1="392" y1="160" x2="416" y2="160"/>
+  <text class="tx" x="422" y="165">Condenser aperture</text>
+
+  <!-- Sample -->
+  <line class="smp" x1="240" y1="215" x2="360" y2="215"/>
+  <line class="lead" x1="368" y1="215" x2="416" y2="215"/>
+  <text class="tsm" x="422" y="220">Sample</text>
+
+  <!-- Objective lens -->
+  <line class="bar" x1="205" y1="252" x2="245" y2="252"/>
+  <line class="bar" x1="355" y1="252" x2="395" y2="252"/>
+  <line class="lead" x1="402" y1="252" x2="416" y2="252"/>
+  <text class="tx" x="422" y="257">Objective lens</text>
+
+  <!-- Objective aperture -->
+  <line class="bar" x1="215" y1="292" x2="272" y2="292"/>
+  <line class="bar" x1="328" y1="292" x2="385" y2="292"/>
+  <line class="lead" x1="392" y1="292" x2="416" y2="292"/>
+  <text class="tx" x="422" y="297">Objective aperture</text>
+
+  <!-- Selected area aperture -->
+  <line class="bar" x1="215" y1="320" x2="286" y2="320"/>
+  <line class="bar" x1="314" y1="320" x2="385" y2="320"/>
+  <line class="lead" x1="392" y1="320" x2="416" y2="320"/>
+  <text class="tx" x="422" y="325">Selected area aperture</text>
+
+  <!-- Intermediate lenses -->
+  <line class="bar" x1="205" y1="362" x2="245" y2="362"/>
+  <line class="bar" x1="355" y1="362" x2="395" y2="362"/>
+  <line class="bar" x1="205" y1="386" x2="245" y2="386"/>
+  <line class="bar" x1="355" y1="386" x2="395" y2="386"/>
+  <path class="brk" d="M402 362 H410 V386 H402"/>
+  <line class="lead" x1="410" y1="374" x2="416" y2="374"/>
+  <text class="tx" x="422" y="380">Intermediate lenses</text>
+
+  <!-- Projective lens -->
+  <line class="bar" x1="205" y1="428" x2="245" y2="428"/>
+  <line class="bar" x1="355" y1="428" x2="395" y2="428"/>
+  <line class="lead" x1="402" y1="428" x2="416" y2="428"/>
+  <text class="tx" x="422" y="433">Projective lens</text>
+
+  <!-- Fluorescent screen -->
+  <line class="scr" x1="205" y1="480" x2="395" y2="480"/>
+  <line class="lead" x1="402" y1="480" x2="416" y2="480"/>
+  <text class="tx" x="422" y="485">Fluorescent screen</text>
+
+  <text class="cap" x="360" y="510">Schematic</text>
+
+</svg>
+
+<h4>Sample Conditions</h4>
+
+<p>
+The beam must pass through the specimen, and the column is under vacuum. The sample therefore needs to be:
+</p>
+
+<ul>
+    <li><strong>Thin:</strong> thickness \(&lt;100\ \text{nm}\).</li>
+    <li><strong>Dry.</strong></li>
+    <li><strong>Non-volatile.</strong></li>
+    <li><strong>Stable in vacuum.</strong></li>
+</ul>
+
+<h4>Beam Damage</h4>
+
+<p>
+A high-energy electron beam (\(80\text{–}300\ \text{kV}\)) can damage:
+</p>
+
+<ul>
+    <li>Polymers</li>
+    <li>Organic nanocarriers</li>
+    <li>Liposomes</li>
+    <li>Proteins</li>
+    <li>DNA structures</li>
+</ul>
+
+<p>
+To limit the damage:
+</p>
+
+<ul>
+    <li><strong>Use low-dose imaging.</strong></li>
+    <li><strong>Use cryo-TEM for sensitive samples.</strong></li>
+</ul>
+
+<h3>How Does TEM Form an Image?</h3>
+
+<p>
+<strong>Transmission electron microscopy (TEM)</strong> uses electrons that pass through a <strong>thin specimen</strong>.
+</p>
+
+<ul>
+    <li>In conventional bright-field TEM, regions that <strong>scatter more electrons out of the transmitted beam</strong> can appear <strong>darker</strong>.</li>
+    <li><strong>Disperse a little coating material on a grid</strong> to inspect particles and tubes.</li>
+    <li>To examine the <strong>actual electrode interface</strong>, prepare a suitable <strong>thin cross-section</strong>.</li>
+</ul>
+
+<svg id="svg-tem-image-formation" viewBox="0 0 720 486" width="100%" role="img"
+     aria-label="TEM: electrons pass through a thin specimen, some are scattered by a particle, a lens system focuses them onto an image detector"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-tem-image-formation { --c-teal: #0f766e; --c-orange: #b45309; }
+    @media (prefers-color-scheme: dark) {
+      #svg-tem-image-formation { --c-teal: #5eead4; --c-orange: #f0a35e; }
+    }
+    #svg-tem-image-formation .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-tem-image-formation .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-tem-image-formation .tx { font: 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-tem-image-formation .lg { font: 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: start; }
+    #svg-tem-image-formation .tt { font: 16px "Times New Roman", Times, serif; fill: var(--c-teal); text-anchor: start; }
+    #svg-tem-image-formation .box { fill: none; stroke: var(--text); stroke-width: 1.5; }
+    #svg-tem-image-formation .spec { stroke: var(--c-teal); stroke-width: 4; stroke-linecap: round; fill: none; }
+    #svg-tem-image-formation .part { fill: var(--c-orange); fill-opacity: 0.85; stroke: var(--c-orange); stroke-width: 1.5; }
+    #svg-tem-image-formation .lens { fill: var(--link); fill-opacity: 0.1; stroke: var(--text); stroke-width: 1.5; }
+    #svg-tem-image-formation .det { stroke: var(--text); stroke-width: 4; stroke-linecap: round; fill: none; }
+    #svg-tem-image-formation .arr { stroke: var(--link); stroke-width: 2.5; stroke-linecap: round; fill: none; marker-end: url(#svg-tem-image-formation-head); }
+    #svg-tem-image-formation .arro { stroke: var(--c-orange); stroke-width: 2.5; stroke-linecap: round; fill: none; marker-end: url(#svg-tem-image-formation-heado); }
+    #svg-tem-image-formation .head { fill: var(--link); }
+    #svg-tem-image-formation .heado { fill: var(--c-orange); }
+    #svg-tem-image-formation .div { stroke: var(--rule); stroke-width: 1; }
+  </style>
+
+  <defs>
+    <marker id="svg-tem-image-formation-head" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto">
+      <path class="head" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+    <marker id="svg-tem-image-formation-heado" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto">
+      <path class="heado" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+  </defs>
+
+  <text class="ttl" x="360" y="28">TEM: electrons passing through a thin specimen</text>
+
+  <!-- Source -->
+  <rect class="box" x="250" y="50" width="200" height="34" rx="3"/>
+  <text class="tx" x="350" y="73">Electron source</text>
+
+  <!-- Incident electrons -->
+  <line class="arr" x1="310" y1="84" x2="310" y2="184"/>
+  <line class="arr" x1="350" y1="84" x2="350" y2="180"/>
+  <line class="arr" x1="390" y1="84" x2="390" y2="184"/>
+
+  <!-- Thin specimen with particle -->
+  <line class="spec" x1="190" y1="190" x2="510" y2="190"/>
+  <circle class="part" cx="350" cy="190" r="9"/>
+  <text class="tt" x="522" y="196">Thin specimen</text>
+
+  <!-- Transmitted and scattered electrons -->
+  <line class="arr" x1="310" y1="198" x2="310" y2="288"/>
+  <line class="arr" x1="390" y1="198" x2="390" y2="288"/>
+  <line class="arro" x1="357" y1="199" x2="418" y2="288"/>
+
+  <!-- Lens system -->
+  <ellipse class="lens" cx="350" cy="305" rx="140" ry="14"/>
+  <text class="lg" x="502" y="311">Lens system</text>
+  <line class="arr" x1="350" y1="319" x2="350" y2="368"/>
+
+  <!-- Detector -->
+  <line class="det" x1="250" y1="380" x2="450" y2="380"/>
+  <text class="tx" x="350" y="408">Image detector</text>
+
+  <!-- Legend -->
+  <line class="div" x1="16" y1="424" x2="704" y2="424"/>
+  <line class="arr" x1="40" y1="446" x2="74" y2="446"/>
+  <text class="lg" x="86" y="452">Unscattered electrons</text>
+  <line class="arro" x1="360" y1="446" x2="394" y2="446"/>
+  <text class="lg" x="406" y="452">Electrons scattered by the particle</text>
+
+  <text class="cap" x="360" y="476">Schematic. The detector forms a projection through the specimen thickness.</text>
+
+</svg>
+
+<h3>Where Are the Particles in This TEM Image?</h3>
+
+<p>
+<strong>Dark particles appear alongside and over the projected nanotube network.</strong>
+</p>
+
+<ul>
+    <li>The authors identify the composite as <strong>gold nanoparticles on nanotubes</strong> and report <strong>elemental analysis</strong> alongside the microscopy.</li>
+    <li>Measure <strong>many separated particles</strong> using the scale bar.</li>
+    <li>A dark spot or a pale halo <strong>alone cannot identify an antibody</strong>.</li>
+</ul>
+
+<figure style="text-align:center;">
+    <img src="../img/tem-gold-nanoparticles-nanotubes.png" alt="TEM image of dark gold nanoparticles alongside and over a projected nanotube network, with a 200 nm scale bar" width="400">
+    <figcaption><strong>Fig 2</strong> TEM image of gold nanoparticles on nanotubes. Published TEM image: Wang, Han &amp; Zhang (2023), Fig. 1D, cropped. Original scale bar retained.</figcaption>
+</figure>
+
+<h3>Practice: How Wide Is the Particle?</h3>
+
+<div class="problem">
+
+  <p class="problem-tag">Problem 1</p>
+
+  <p>
+    On an image, a 200 nm scale bar spans 120 pixels. The particle spans 24 pixels across its diameter. Find the particle diameter.
+  </p>
+
+  <details class="solution">
+
+    <summary>Solution</summary>
+
+    <div class="solution-body">
+
+      <svg id="svg-pixel-scale-exercise" viewBox="0 0 720 292" width="100%" role="img"
+           aria-label="A particle spanning 24 pixels and a 200 nm scale bar spanning 120 pixels, drawn with the same pixel scale"
+           style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+        <style>
+          #svg-pixel-scale-exercise { --c-teal: #0f766e; }
+          @media (prefers-color-scheme: dark) {
+            #svg-pixel-scale-exercise { --c-teal: #5eead4; }
+          }
+          #svg-pixel-scale-exercise .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+          #svg-pixel-scale-exercise .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+          #svg-pixel-scale-exercise .tx { font: 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+          #svg-pixel-scale-exercise .particle { fill: var(--c-teal); fill-opacity: 0.12; stroke: var(--c-teal); stroke-width: 2.5; }
+          #svg-pixel-scale-exercise .dim { stroke: var(--text); stroke-width: 2; stroke-linecap: round; fill: none; marker-start: url(#svg-pixel-scale-exercise-head); marker-end: url(#svg-pixel-scale-exercise-head); }
+          #svg-pixel-scale-exercise .bar { stroke: var(--text); stroke-width: 3; stroke-linecap: round; fill: none; }
+          #svg-pixel-scale-exercise .head { fill: var(--text); }
+        </style>
+
+        <defs>
+          <marker id="svg-pixel-scale-exercise-head" viewBox="0 0 10 10" refX="9" refY="5"
+                  markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path class="head" d="M0 0 L10 5 L0 10 z"/>
+          </marker>
+        </defs>
+
+        <text class="ttl" x="360" y="28">Pixel measurements on an image</text>
+
+        <!-- Particle -->
+        <text class="tx" x="360" y="70">Image diameter: 24 pixels</text>
+        <circle class="particle" cx="360" cy="125" r="36"/>
+        <line class="dim" x1="326" y1="125" x2="394" y2="125"/>
+
+        <!-- Scale bar -->
+        <line class="bar" x1="180" y1="215" x2="540" y2="215"/>
+        <line class="bar" x1="180" y1="207" x2="180" y2="223"/>
+        <line class="bar" x1="540" y1="207" x2="540" y2="223"/>
+        <text class="tx" x="360" y="248">200 nm scale bar: 120 pixels</text>
+
+        <text class="cap" x="360" y="278">Schematic. The same pixel scale is used for both measurements.</text>
+
+      </svg>
+
+      <p><strong>Idea:</strong> the scale bar gives the conversion between pixels and nanometres. Convert the particle’s pixel width with it.</p>
+
+      <p>Size represented by one pixel:</p>
+
+      \[
+      \text{scale} = \frac{200\ \text{nm}}{120\ \text{px}} \approx 1.67\ \text{nm px}^{-1}
+      \]
+
+      <p>Particle diameter:</p>
+
+      \[
+      d = \frac{24\ \text{px}}{120\ \text{px}} \times 200\ \text{nm}
+      \]
+
+      \[
+      d = 0.2 \times 200\ \text{nm} = 40\ \text{nm}
+      \]
+
+      <p>
+      One diameter describes <strong>one particle</strong>. To report a size distribution, measure many particles from multiple fields.
+      </p>
+
+      <p class="answer">
+        <strong>Answer:</strong> The particle diameter is \(40\ \text{nm}\).
+      </p>
+
+    </div>
+
+  </details>
+
+</div>
+
+<h3>What Does Raman Spectroscopy Measure?</h3>
+
+<p>
+<strong>A small fraction of scattered laser photons exchanges energy with molecular or lattice vibrations.</strong>
+</p>
+
+<ul>
+    <li><strong>Rayleigh scattering:</strong> unshifted photons leave with the <strong>same energy</strong> as the laser photon.</li>
+    <li><strong>Stokes Raman scattering:</strong> the photon <strong>loses energy to a vibration</strong>, so the scattered photon has a lower energy.</li>
+    <li>The spectrum plots intensity against <strong>Raman shift</strong> (\(\mathrm{cm^{-1}}\)), which is the difference between the laser and scattered photon energies expressed as a wavenumber.</li>
+    <li>A vibration is <strong>Raman-active</strong> when it changes the <strong>polarizability</strong>, the ease with which the electron cloud distorts.</li>
+</ul>
+
+<p>
+The energy difference between the incident and scattered photon corresponds to the energy of the vibration. This is how a Raman peak identifies a vibration.
+</p>
+
+<svg id="svg-raman-scattering" viewBox="0 0 720 300" width="100%" role="img"
+     aria-label="Laser photon scattered by a sample: Rayleigh scattering with the same energy and Stokes Raman scattering with lower photon energy"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-raman-scattering { --c-teal: #0f766e; }
+    @media (prefers-color-scheme: dark) {
+      #svg-raman-scattering { --c-teal: #5eead4; }
+    }
+    #svg-raman-scattering .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-raman-scattering .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); }
+    #svg-raman-scattering .capc { text-anchor: middle; }
+    #svg-raman-scattering .tx { font: 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-raman-scattering .tl { font: 17px "Times New Roman", Times, serif; fill: var(--link); text-anchor: middle; }
+    #svg-raman-scattering .ray { font: 700 17px "Times New Roman", Times, serif; fill: var(--link); text-anchor: start; }
+    #svg-raman-scattering .sto { font: 700 17px "Times New Roman", Times, serif; fill: var(--c-teal); text-anchor: start; }
+    #svg-raman-scattering .wave { stroke: var(--link); stroke-width: 2.5; stroke-linecap: round; fill: none; }
+    #svg-raman-scattering .inc { stroke: var(--link); stroke-width: 2.5; stroke-linecap: round; fill: none; marker-end: url(#svg-raman-scattering-head); }
+    #svg-raman-scattering .rl { stroke: var(--link); stroke-width: 2.5; stroke-linecap: round; fill: none; marker-end: url(#svg-raman-scattering-head); }
+    #svg-raman-scattering .st { stroke: var(--c-teal); stroke-width: 2.5; stroke-linecap: round; fill: none; marker-end: url(#svg-raman-scattering-headt); }
+    #svg-raman-scattering .smp { fill: var(--c-teal); fill-opacity: 0.12; stroke: var(--c-teal); stroke-width: 2.5; }
+    #svg-raman-scattering .head { fill: var(--link); }
+    #svg-raman-scattering .headt { fill: var(--c-teal); }
+  </style>
+
+  <defs>
+    <marker id="svg-raman-scattering-head" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto">
+      <path class="head" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+    <marker id="svg-raman-scattering-headt" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto">
+      <path class="headt" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+  </defs>
+
+  <text class="ttl" x="360" y="28">Rayleigh and Stokes Raman scattering</text>
+
+  <!-- Laser photon -->
+  <text class="tl" x="110" y="118">Laser photon</text>
+  <path class="wave" d="M40 150 q10 -16 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/>
+  <line class="inc" x1="190" y1="150" x2="288" y2="150"/>
+
+  <!-- Sample -->
+  <circle class="smp" cx="330" cy="150" r="36"/>
+  <text class="tx" x="330" y="216">Sample</text>
+
+  <!-- Rayleigh -->
+  <line class="rl" x1="362" y1="134" x2="516" y2="78"/>
+  <text class="ray" x="530" y="80">Rayleigh</text>
+  <text class="cap" x="530" y="100">Same energy</text>
+
+  <!-- Stokes Raman -->
+  <line class="st" x1="362" y1="166" x2="516" y2="222"/>
+  <text class="sto" x="530" y="230">Stokes Raman</text>
+  <text class="cap" x="530" y="250">Lower photon energy</text>
+
+  <text class="cap capc" x="360" y="288">Schematic. The photon-energy difference corresponds to the vibration.</text>
+
+</svg>
+
+<h3>What Are the D and G Bands in Carbon Nanotubes?</h3>
+
+<p>
+<strong>The G band near \(1580\ \mathrm{cm^{-1}}\) arises from vibrations of \(\mathrm{sp^2}\) carbon.</strong> <strong>Defects and edges can activate the D band near \(1350\ \mathrm{cm^{-1}}\).</strong>
+</p>
+
+<ul>
+    <li>Compare carbon structures using the <strong>same laser wavelength, power and baseline treatment</strong>.</li>
+    <li>Record spectra at <strong>multiple locations</strong>.</li>
+    <li>A change in the \(I_\mathrm{D}/I_\mathrm{G}\) ratio can indicate a <strong>change in the carbon</strong>. It <strong>does not identify a protein</strong> or give <strong>antibody coverage</strong>.</li>
+</ul>
+
+<svg id="svg-raman-d-g-bands" viewBox="0 0 720 398" width="100%" role="img"
+     aria-label="Schematic Raman spectrum of a carbon coating showing the D band near 1350 and the G band near 1580 per centimetre"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-raman-d-g-bands { --c-teal: #0f766e; }
+    @media (prefers-color-scheme: dark) {
+      #svg-raman-d-g-bands { --c-teal: #5eead4; }
+    }
+    #svg-raman-d-g-bands .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-raman-d-g-bands .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-raman-d-g-bands .tick { font: 14px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-raman-d-g-bands .tx { font: 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-raman-d-g-bands .pk { font: 700 18px "Times New Roman", Times, serif; fill: var(--accent); text-anchor: middle; }
+    #svg-raman-d-g-bands .axis { stroke: var(--text); stroke-width: 1.5; stroke-linecap: round; fill: none; }
+    #svg-raman-d-g-bands .tk { stroke: var(--text); stroke-width: 1.2; stroke-linecap: round; }
+    #svg-raman-d-g-bands .sol { stroke: var(--c-teal); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    #svg-raman-d-g-bands .gd { stroke: var(--rule); stroke-width: 1.2; stroke-dasharray: 5 4; stroke-linecap: round; fill: none; }
+    #svg-raman-d-g-bands .lbl {
+      width: 100%; height: 100%; display: flex; align-items: center;
+      justify-content: center; font: 16px/1 "Times New Roman", Times, serif;
+      color: var(--text); white-space: nowrap;
+    }
+  </style>
+
+  <text class="ttl" x="360" y="28">Raman bands of a carbon nanotube coating</text>
+
+  <!-- Axes -->
+  <line class="axis" x1="90" y1="56" x2="90" y2="300"/>
+  <line class="axis" x1="90" y1="300" x2="680" y2="300"/>
+
+  <!-- Ticks -->
+  <line class="tk" x1="90" y1="300" x2="90" y2="306"/>
+  <line class="tk" x1="164" y1="300" x2="164" y2="306"/>
+  <line class="tk" x1="238" y1="300" x2="238" y2="306"/>
+  <line class="tk" x1="311" y1="300" x2="311" y2="306"/>
+  <line class="tk" x1="385" y1="300" x2="385" y2="306"/>
+  <line class="tk" x1="459" y1="300" x2="459" y2="306"/>
+  <line class="tk" x1="533" y1="300" x2="533" y2="306"/>
+  <line class="tk" x1="606" y1="300" x2="606" y2="306"/>
+  <line class="tk" x1="680" y1="300" x2="680" y2="306"/>
+  <text class="tick" x="90" y="324">1000</text>
+  <text class="tick" x="164" y="324">1100</text>
+  <text class="tick" x="238" y="324">1200</text>
+  <text class="tick" x="311" y="324">1300</text>
+  <text class="tick" x="385" y="324">1400</text>
+  <text class="tick" x="459" y="324">1500</text>
+  <text class="tick" x="533" y="324">1600</text>
+  <text class="tick" x="606" y="324">1700</text>
+  <text class="tick" x="680" y="324">1800</text>
+
+  <!-- Axis titles -->
+  <foreignObject x="285" y="334" width="200" height="28" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl">Raman shift (\( \mathrm{cm^{-1}} \))</div>
+  </foreignObject>
+  <text class="tx" x="36" y="178" transform="rotate(-90 36 178)">Intensity (a.u.)</text>
+
+  <!-- Guides -->
+  <line class="gd" x1="348" y1="176" x2="348" y2="296"/>
+  <line class="gd" x1="518" y1="116" x2="518" y2="296"/>
+
+  <!-- Spectrum -->
+  <path class="sol" d="M90 296 L288 296 C318 296 322 170 348 170 C374 170 378 296 408 296 L468 296 C492 296 495 110 518 110 C541 110 544 296 568 296 L680 296"/>
+
+  <!-- Band labels -->
+  <text class="pk" x="348" y="158">D</text>
+  <text class="pk" x="518" y="98">G</text>
+
+  <text class="cap" x="360" y="384">Schematic. Illustrative visible-excitation Raman spectrum of a carbon coating.</text>
+
+</svg>
+
+<p>
+The G band comes from the in-plane stretching of \(\mathrm{sp^2}\) carbon, which is present in an ordered nanotube wall. The D band is activated by <strong>defects and edges</strong>, so the \(I_\mathrm{D}/I_\mathrm{G}\) ratio compares the defect-activated signal with the ordered-carbon signal. It reports on the carbon only, so a change in it cannot show that a protein or antibody is present.
+</p>
+
+<h3>Practice: Did the Raman D/G Ratio Change?</h3>
+
+<div class="problem">
+
+  <p class="problem-tag">Problem 1</p>
+
+  <p>
+    At the same laser wavelength, the G-band height is 1000 counts in both spectra. The D-band height changes from 800 to 1100 counts. Calculate \(I_\mathrm{D}/I_\mathrm{G}\) before and after treatment, and state whether the ratio changed.
+  </p>
+
+  <details class="solution">
+
+    <summary>Solution</summary>
+
+    <div class="solution-body">
+
+      <p><strong>Idea:</strong> the D/G ratio is the D-band peak height divided by the G-band peak height. Because the same laser wavelength is used and \(I_\mathrm{G}\) is unchanged, any difference in the ratio comes from the D band.</p>
+
+      \[
+      \frac{I_\mathrm{D}}{I_\mathrm{G}}
+      \]
+
+      <p>Before treatment:</p>
+
+      \[
+      \frac{I_\mathrm{D}}{I_\mathrm{G}} = \frac{800}{1000} = 0.80
+      \]
+
+      <p>After treatment:</p>
+
+      \[
+      \frac{I_\mathrm{D}}{I_\mathrm{G}} = \frac{1100}{1000} = 1.10
+      \]
+
+      <p>
+      The ratio rose from \(0.80\) to \(1.10\). The D band grew relative to the G band, which indicates that the carbon changed. The ratio is a property of the carbon only, so these data do not show whether an antibody attached.
+      </p>
+
+      <p class="answer">
+        <strong>Answer:</strong> \(I_\mathrm{D}/I_\mathrm{G}\) increased from \(0.80\) to \(1.10\). These data alone do not tell us whether an antibody attached.
+      </p>
+
+    </div>
+
+  </details>
+
+</div>
+
+<h3>Why Do Crystalline Materials Give XRD Peaks?</h3>
+
+<p>
+<strong>In X-ray diffraction (XRD), waves scattered from regularly spaced planes reinforce one another at particular angles.</strong> A crystal has sets of parallel atomic planes. X-rays reflected from neighbouring planes travel different path lengths, and they add up (constructive interference) only when the extra path is a whole number of wavelengths. This gives a peak at that angle.
+</p>
+
+<p><strong>Bragg's law:</strong></p>
+
+\[
+n\lambda = 2d\sin\theta
+\]
+
+<p>Where:</p>
+
+<ul>
+    <li>\(n\) = order of the reflection (a positive integer).</li>
+    <li>\(\lambda\) = X-ray wavelength.</li>
+    <li>\(d\) = spacing between the lattice planes.</li>
+    <li>\(\theta\) = angle between the incident beam and the set of lattice planes.</li>
+</ul>
+
+<p>
+The scan reports \(2\theta\), the angle between the incident and diffracted beams. The peak position therefore gives \(d\) once \(\lambda\) is known.
+</p>
+
+<svg id="svg-bragg-diffraction" viewBox="0 0 720 414" width="100%" role="img"
+     aria-label="Bragg diffraction: X-rays reflected from two lattice planes spaced d apart, with the angle theta between the incident beam and the planes"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-bragg-diffraction { --c-teal: #0f766e; --c-orange: #b45309; }
+    @media (prefers-color-scheme: dark) {
+      #svg-bragg-diffraction { --c-teal: #5eead4; --c-orange: #f0a35e; }
+    }
+    #svg-bragg-diffraction .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-bragg-diffraction .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-bragg-diffraction .lg { font: 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: start; }
+    #svg-bragg-diffraction .tl { font: 17px "Times New Roman", Times, serif; fill: var(--link); text-anchor: start; }
+    #svg-bragg-diffraction .tt { font: 17px "Times New Roman", Times, serif; fill: var(--c-teal); text-anchor: end; }
+    #svg-bragg-diffraction .plane { stroke: var(--muted); stroke-width: 1.2; stroke-dasharray: 5 4; stroke-linecap: round; fill: none; }
+    #svg-bragg-diffraction .atom { fill: var(--c-orange); fill-opacity: 0.85; stroke: var(--c-orange); stroke-width: 1.5; }
+    #svg-bragg-diffraction .inc { stroke: var(--link); stroke-width: 2.5; stroke-linecap: round; fill: none; marker-end: url(#svg-bragg-diffraction-head); }
+    #svg-bragg-diffraction .dif { stroke: var(--c-teal); stroke-width: 2.5; stroke-linecap: round; fill: none; marker-end: url(#svg-bragg-diffraction-headt); }
+    #svg-bragg-diffraction .arc { stroke: var(--text); stroke-width: 1.5; stroke-linecap: round; fill: none; }
+    #svg-bragg-diffraction .ext { stroke: var(--muted); stroke-width: 1.2; stroke-linecap: round; fill: none; }
+    #svg-bragg-diffraction .dim { stroke: var(--text); stroke-width: 1.5; stroke-linecap: round; fill: none; marker-start: url(#svg-bragg-diffraction-headd); marker-end: url(#svg-bragg-diffraction-headd); }
+    #svg-bragg-diffraction .head { fill: var(--link); }
+    #svg-bragg-diffraction .headt { fill: var(--c-teal); }
+    #svg-bragg-diffraction .headd { fill: var(--text); }
+    #svg-bragg-diffraction .div { stroke: var(--rule); stroke-width: 1; }
+    #svg-bragg-diffraction .lbl {
+      width: 100%; height: 100%; display: flex; align-items: center;
+      justify-content: center; font: 17px/1 "Times New Roman", Times, serif;
+      color: var(--text); white-space: nowrap;
+    }
+  </style>
+
+  <defs>
+    <marker id="svg-bragg-diffraction-head" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto">
+      <path class="head" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+    <marker id="svg-bragg-diffraction-headt" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto">
+      <path class="headt" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+    <marker id="svg-bragg-diffraction-headd" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path class="headd" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+    <g id="svg-bragg-diffraction-row">
+      <line class="plane" x1="80" y1="0" x2="625" y2="0"/>
+      <circle class="atom" cx="100" cy="0" r="6"/>
+      <circle class="atom" cx="150" cy="0" r="6"/>
+      <circle class="atom" cx="200" cy="0" r="6"/>
+      <circle class="atom" cx="250" cy="0" r="6"/>
+      <circle class="atom" cx="300" cy="0" r="6"/>
+      <circle class="atom" cx="350" cy="0" r="6"/>
+      <circle class="atom" cx="400" cy="0" r="6"/>
+      <circle class="atom" cx="450" cy="0" r="6"/>
+      <circle class="atom" cx="500" cy="0" r="6"/>
+      <circle class="atom" cx="550" cy="0" r="6"/>
+      <circle class="atom" cx="600" cy="0" r="6"/>
+    </g>
+  </defs>
+
+  <text class="ttl" x="360" y="28">Bragg diffraction from lattice planes</text>
+
+  <!-- Lattice planes -->
+  <use href="#svg-bragg-diffraction-row" x="0" y="220"/>
+  <use href="#svg-bragg-diffraction-row" x="0" y="270"/>
+  <use href="#svg-bragg-diffraction-row" x="0" y="320"/>
+
+  <!-- Incident X-rays -->
+  <line class="inc" x1="100" y1="100" x2="400" y2="220"/>
+  <line class="inc" x1="100" y1="170" x2="350" y2="270"/>
+  <text class="tl" x="50" y="76">Incident X-rays</text>
+
+  <!-- Diffracted X-rays -->
+  <line class="dif" x1="400" y1="220" x2="600" y2="140"/>
+  <line class="dif" x1="350" y1="270" x2="600" y2="170"/>
+  <text class="tt" x="640" y="106">Diffracted X-rays</text>
+
+  <!-- Angle theta -->
+  <path class="arc" d="M340 220 A60 60 0 0 1 344.3 197.7"/>
+  <foreignObject x="299.7" y="192.6" width="20" height="20" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl">\( \theta \)</div>
+  </foreignObject>
+
+  <!-- Plane spacing d -->
+  <line class="ext" x1="625" y1="220" x2="658" y2="220"/>
+  <line class="ext" x1="625" y1="270" x2="658" y2="270"/>
+  <line class="dim" x1="650" y1="222" x2="650" y2="268"/>
+  <foreignObject x="664" y="233" width="24" height="24" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl">\( d \)</div>
+  </foreignObject>
+
+  <!-- Legend -->
+  <line class="div" x1="16" y1="346" x2="704" y2="346"/>
+  <circle class="atom" cx="46" cy="372" r="6"/>
+  <text class="lg" x="62" y="378">Atom in a lattice plane</text>
+  <line class="plane" x1="330" y1="372" x2="364" y2="372"/>
+  <text class="lg" x="376" y="378">Lattice plane</text>
+
+  <text class="cap" x="360" y="404">Schematic. \u03b8 is the angle between the incident beam and a set of lattice planes.</text>
+
+</svg>
+
+<h3>What Does the XRD Pattern Tell Us About Gold?</h3>
+
+<p>
+<strong>Several peaks at the expected positions support crystalline face-centred cubic (fcc) gold in the coating.</strong>
+</p>
+
+<ul>
+    <li>With \(\mathrm{Cu\,K\alpha}\) radiation, common Au peaks lie near \(38.2^\circ\), \(44.4^\circ\), \(64.6^\circ\) and \(77.5^\circ\) in \(2\theta\). They correspond to the \((111)\), \((200)\), \((220)\) and \((311)\) reflections, each from a different family of planes.</li>
+    <li><strong>Match several reflections</strong> against a reference. One peak alone is not enough to identify a phase.</li>
+    <li>A thin, disordered antibody film generally gives <strong>no distinct conventional powder peak</strong>.</li>
+    <li>An unchanged pattern is <strong>compatible with immobilization</strong>. It shows that the gold crystal structure survived, but it cannot show that an antibody is present.</li>
+</ul>
+
+<svg id="svg-xrd-gold-pattern" viewBox="0 0 720 400" width="100%" role="img"
+     aria-label="Schematic powder XRD pattern of crystalline gold with (111), (200), (220) and (311) peaks near 38.2, 44.4, 64.6 and 77.5 degrees two-theta"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-xrd-gold-pattern { --c-teal: #0f766e; }
+    @media (prefers-color-scheme: dark) {
+      #svg-xrd-gold-pattern { --c-teal: #5eead4; }
+    }
+    #svg-xrd-gold-pattern .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-xrd-gold-pattern .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-xrd-gold-pattern .tick { font: 14px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-xrd-gold-pattern .tx { font: 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-xrd-gold-pattern .pk { font: 700 16px "Times New Roman", Times, serif; fill: var(--accent); text-anchor: middle; }
+    #svg-xrd-gold-pattern .axis { stroke: var(--text); stroke-width: 1.5; stroke-linecap: round; fill: none; }
+    #svg-xrd-gold-pattern .tk { stroke: var(--text); stroke-width: 1.2; stroke-linecap: round; }
+    #svg-xrd-gold-pattern .sol { stroke: var(--c-teal); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    #svg-xrd-gold-pattern .lbl {
+      width: 100%; height: 100%; display: flex; align-items: center;
+      justify-content: center; font: 16px/1 "Times New Roman", Times, serif;
+      color: var(--text); white-space: nowrap;
+    }
+  </style>
+
+  <text class="ttl" x="360" y="28">Powder XRD pattern of crystalline gold (Au)</text>
+
+  <!-- Axes -->
+  <line class="axis" x1="90" y1="56" x2="90" y2="300"/>
+  <line class="axis" x1="90" y1="300" x2="680" y2="300"/>
+
+  <!-- Ticks -->
+  <line class="tk" x1="139.2" y1="300" x2="139.2" y2="306"/>
+  <line class="tk" x1="237.5" y1="300" x2="237.5" y2="306"/>
+  <line class="tk" x1="335.8" y1="300" x2="335.8" y2="306"/>
+  <line class="tk" x1="434.2" y1="300" x2="434.2" y2="306"/>
+  <line class="tk" x1="532.5" y1="300" x2="532.5" y2="306"/>
+  <line class="tk" x1="630.8" y1="300" x2="630.8" y2="306"/>
+  <text class="tick" x="139.2" y="324">30</text>
+  <text class="tick" x="237.5" y="324">40</text>
+  <text class="tick" x="335.8" y="324">50</text>
+  <text class="tick" x="434.2" y="324">60</text>
+  <text class="tick" x="532.5" y="324">70</text>
+  <text class="tick" x="630.8" y="324">80</text>
+
+  <!-- Axis titles -->
+  <foreignObject x="255" y="334" width="260" height="28" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl">Diffraction angle \( 2\theta \) (degrees)</div>
+  </foreignObject>
+  <text class="tx" x="36" y="178" transform="rotate(-90 36 178)">Intensity (a.u.)</text>
+
+  <!-- Pattern -->
+  <path class="sol" d="M90 296 L197.8 296 C211.8 296 212.8 100 219.8 100 C226.8 100 227.8 296 241.8 296 L258.8 296 C272.8 296 273.8 214 280.8 214 C287.8 214 288.8 296 302.8 296 L457.4 296 C471.4 296 472.4 247 479.4 247 C486.4 247 487.4 296 501.4 296 L584.3 296 C598.3 296 599.3 250 606.3 250 C613.3 250 614.3 296 628.3 296 L680 296"/>
+
+  <!-- Peak labels -->
+  <text class="pk" x="219.8" y="86">(111)</text>
+  <text class="pk" x="280.8" y="200">(200)</text>
+  <text class="pk" x="479.4" y="233">(220)</text>
+  <text class="pk" x="606.3" y="236">(311)</text>
+
+  <text class="cap" x="360" y="386">Schematic. Peak heights and widths are illustrative.</text>
+
+</svg>
+
+<h3>Practice: What Spacing Gives the Gold (111) Peak?</h3>
+
+<div class="problem">
+
+  <p class="problem-tag">Problem 1</p>
+
+  <p>
+    For a first-order peak at \(2\theta = 38.2^\circ\), use \(\mathrm{Cu\,K\alpha}\) radiation with \(\lambda = 0.1541\ \text{nm}\). Find the plane spacing \(d\).
+  </p>
+
+  <details class="solution">
+
+    <summary>Solution</summary>
+
+    <div class="solution-body">
+
+      <p><strong>Idea:</strong> the scan gives \(2\theta\), but Bragg's law uses \(\theta\). Halve the measured angle first, then solve Bragg's law for \(d\) with \(n = 1\).</p>
+
+      \[
+      n\lambda = 2d\sin\theta \quad\Rightarrow\quad d = \frac{\lambda}{2\sin\theta}
+      \]
+
+      <p>Angle:</p>
+
+      \[
+      \theta = \frac{38.2^\circ}{2} = 19.1^\circ
+      \]
+
+      <p>Substituting the values:</p>
+
+      \[
+      d = \frac{0.1541\ \text{nm}}{2\sin 19.1^\circ}
+      = \frac{0.1541\ \text{nm}}{2 \times 0.3272}
+      \]
+
+      \[
+      d \approx 0.235\ \text{nm}
+      \]
+
+      <p>
+      This is the distance between one <strong>family of lattice planes</strong>, here the \((111)\) planes. A particle may contain many such planes.
+      </p>
+
+      <p class="answer">
+        <strong>Answer:</strong> The plane spacing is \(d \approx 0.235\ \text{nm}\).
+      </p>
+
+    </div>
+
+  </details>
+
+</div>
+
+
+
+        <hr>
+    </div>
+</body>

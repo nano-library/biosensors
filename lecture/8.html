@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Nanomaterials & Post-Fabrication Biosensor</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.MathJax = {
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div id="navigation">
+        <nav class="concept-nav" aria-label="Concept navigation">
+            <a class="nav-btn prev" href="7.html" rel="prev">\(\leftarrow\) Voltammetric Techniques</a>
+
+            <a class="nav-btn home" href="../index.html">Contents</a>
+
+            <a class="nav-btn next" href="9.html" rel="next">Biosensor Characterization \(\rightarrow\)</a>
+        </nav>
+    </div>
+    <div id="title">
+        <h2>Nanomaterials & Post-Fabrication Biosensor</h2>
+        <hr>
+    </div>
+    <div id="chapter">
+		
+<h3>Characterizing a Biosensor</h3>
+
+<p>
+After fabrication, a biosensor must be characterized to confirm two things:
+that the <strong>nanomaterials</strong> on the sensor surface have the intended
+structure, and that the <strong>bioreceptor</strong> has been successfully
+<strong>immobilized</strong> on that surface. The techniques used are
+<strong>FTIR</strong>, <strong>Raman</strong>, <strong>XPS</strong>,
+<strong>XRD</strong>, <strong>SEM</strong> and <strong>TEM</strong>.
+</p>
+
+<p>
+Each technique probes the sensing interface with a different kind of radiation
+or particle (infrared light, X-rays or electrons) and therefore reveals a
+different property of the surface.
+</p>
+
+<svg id="svg-biosensor-characterization-probes" viewBox="0 0 720 380" width="100%" role="img"
+     aria-label="Probing an immobilized bioreceptor layer on a nanomaterial-coated substrate with infrared light, X-rays and electrons"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-biosensor-characterization-probes { --c-green: #1f7a4d; --c-orange: #b45309; }
+    @media (prefers-color-scheme: dark) {
+      #svg-biosensor-characterization-probes { --c-green: #5fd09a; --c-orange: #f0a35e; }
+    }
+    #svg-biosensor-characterization-probes .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-biosensor-characterization-probes .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-biosensor-characterization-probes .txt { font: 16px "Times New Roman", Times, serif; fill: var(--text); }
+    #svg-biosensor-characterization-probes .t-mid { text-anchor: middle; font-weight: 700; }
+    #svg-biosensor-characterization-probes .t-ir { fill: var(--c-orange); }
+    #svg-biosensor-characterization-probes .t-xr { fill: var(--muted); }
+    #svg-biosensor-characterization-probes .t-ab { fill: var(--accent); }
+    #svg-biosensor-characterization-probes .t-lk { fill: var(--c-orange); }
+    #svg-biosensor-characterization-probes .t-nm { fill: var(--c-green); }
+    #svg-biosensor-characterization-probes .probe { stroke-width: 2; stroke-dasharray: 6 5; stroke-linecap: round; fill: none; }
+    #svg-biosensor-characterization-probes .p-ir { stroke: var(--c-orange); }
+    #svg-biosensor-characterization-probes .p-xr { stroke: var(--muted); }
+    #svg-biosensor-characterization-probes .p-el { stroke: var(--link); }
+    #svg-biosensor-characterization-probes .sub { fill: var(--text); fill-opacity: 0.1; stroke: var(--text); stroke-width: 1.5; stroke-dasharray: 5 4; }
+    #svg-biosensor-characterization-probes .nano { stroke: var(--c-green); stroke-width: 3; stroke-linecap: round; fill: none; }
+    #svg-biosensor-characterization-probes .link { fill: var(--c-orange); stroke: none; }
+    #svg-biosensor-characterization-probes .ab { stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    #svg-biosensor-characterization-probes .lead { stroke: var(--muted); stroke-width: 1.2; fill: none; }
+    #svg-biosensor-characterization-probes .lbl {
+      width: 100%; height: 100%; display: flex; align-items: center;
+      justify-content: center; font: 700 16px/1 "Times New Roman", Times, serif;
+      color: var(--link); white-space: nowrap;
+    }
+  </style>
+
+  <text class="ttl" x="360" y="28">Probing the sensing interface after fabrication</text>
+
+  <!-- probe labels -->
+  <text class="txt t-mid t-ir" x="200" y="66">IR</text>
+  <text class="txt t-mid t-xr" x="330" y="66">X-ray</text>
+  <foreignObject x="440" y="48" width="40" height="26" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl">\( e^{-} \)</div>
+  </foreignObject>
+
+  <!-- probe beams -->
+  <line class="probe p-ir" x1="200" y1="78" x2="280" y2="200"/>
+  <line class="probe p-xr" x1="330" y1="78" x2="330" y2="200"/>
+  <line class="probe p-el" x1="460" y1="78" x2="380" y2="200"/>
+
+  <!-- substrate -->
+  <rect class="sub" x="110" y="290" width="440" height="36" rx="4"/>
+
+  <!-- nanomaterial layer -->
+  <path class="nano" d="M110 280 Q165 268 220 280 T330 280 T440 280 T550 280"/>
+
+  <!-- linkers -->
+  <circle class="link" cx="150" cy="276" r="7"/>
+  <circle class="link" cx="220" cy="279" r="7"/>
+  <circle class="link" cx="290" cy="276" r="7"/>
+  <circle class="link" cx="360" cy="279" r="7"/>
+  <circle class="link" cx="430" cy="276" r="7"/>
+  <circle class="link" cx="500" cy="279" r="7"/>
+
+  <!-- antibodies (bioreceptors) -->
+  <path class="ab" d="M150 269 V236 M138 216 L150 236 L162 216"/>
+  <path class="ab" d="M220 272 V236 M208 216 L220 236 L232 216"/>
+  <path class="ab" d="M290 269 V236 M278 216 L290 236 L302 216"/>
+  <path class="ab" d="M360 272 V236 M348 216 L360 236 L372 216"/>
+  <path class="ab" d="M430 269 V236 M418 216 L430 236 L442 216"/>
+  <path class="ab" d="M500 272 V236 M488 216 L500 236 L512 216"/>
+
+  <!-- component labels -->
+  <line class="lead" x1="518" y1="222" x2="566" y2="222"/>
+  <text class="txt t-ab" x="572" y="227">Bioreceptor</text>
+
+  <line class="lead" x1="510" y1="272" x2="566" y2="254"/>
+  <text class="txt t-lk" x="572" y="259">Linker</text>
+
+  <line class="lead" x1="554" y1="281" x2="566" y2="286"/>
+  <text class="txt t-nm" x="572" y="291">Nanomaterial</text>
+
+  <line class="lead" x1="554" y1="310" x2="566" y2="316"/>
+  <text class="txt" x="572" y="321">Substrate</text>
+
+  <text class="cap" x="330" y="352">Schematic: antibody bioreceptors anchored through linkers to a nanomaterial-coated substrate.</text>
+  <text class="cap" x="330" y="372">Dashed lines indicate the probe used by each technique: infrared light, X-rays, or electrons.</text>
+
+</svg>
+
+<style>
+  .char-table { border-collapse: collapse; width: 100%; margin: 1.5rem 0; color: var(--text); background: transparent; }
+  .char-table th, .char-table td { border: 1px solid var(--rule); padding: 0.45rem 0.6rem; text-align: left; vertical-align: top; }
+  .char-table tr:first-child th { background: var(--code-bg); font-weight: 700; }
+  .char-table td:first-child { background: var(--code-bg); font-weight: 700; }
+</style>
+
+<table class="char-table">
+  <tr>
+    <th>Technique</th>
+    <th>Probe</th>
+    <th>What it confirms</th>
+  </tr>
+  <tr>
+    <td>FTIR</td>
+    <td>Infrared light (absorption)</td>
+    <td>Characteristic vibrations of functional groups; the appearance of protein (amide) bands and linker groups indicates bioreceptor immobilization.</td>
+  </tr>
+  <tr>
+    <td>Raman</td>
+    <td>Monochromatic laser (inelastic scattering)</td>
+    <td>Vibrational fingerprint complementary to FTIR; identifies the nanomaterial and changes in its structure after surface modification.</td>
+  </tr>
+  <tr>
+    <td>XPS</td>
+    <td>X-rays (emitted photoelectrons detected)</td>
+    <td>Elemental composition and chemical states of the top few nanometres of the surface; new elements or bonding states confirm functionalization and immobilization.</td>
+  </tr>
+  <tr>
+    <td>XRD</td>
+    <td>X-rays (diffraction)</td>
+    <td>Crystal structure and phase of the nanomaterial.</td>
+  </tr>
+  <tr>
+    <td>SEM</td>
+    <td>Electron beam \( (e^{-}) \), surface scanning</td>
+    <td>Surface morphology of the nanomaterial and of the modified sensor surface.</td>
+  </tr>
+  <tr>
+    <td>TEM</td>
+    <td>Electron beam \( (e^{-}) \), transmitted</td>
+    <td>Internal structure, size and shape of individual nanostructures at high resolution.</td>
+  </tr>
+</table>
+
+<h3>Why Characterize?</h3>
+
+<h4>Every layer of the sensor needs proof</h4>
+
+<p>
+A biosensor surface is built up layer by layer, from the electrode or transducer
+at the bottom to the blocking agent at the top. Each fabrication step can fail
+on its own, so each layer is checked with techniques suited to the question it
+raises. A failure in a lower layer (for example, a contaminated electrode or a
+coupling reaction that did not work) affects every layer above it.
+</p>
+
+<svg id="svg-biosensor-layer-stack" viewBox="0 0 720 320" width="100%" role="img"
+     aria-label="Layered architecture of a biosensor surface, from electrode to blocking agent"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-biosensor-layer-stack { --c-green: #1f7a4d; --c-orange: #b45309; --c-teal: #0f766e; }
+    @media (prefers-color-scheme: dark) {
+      #svg-biosensor-layer-stack { --c-green: #5fd09a; --c-orange: #f0a35e; --c-teal: #5eead4; }
+    }
+    #svg-biosensor-layer-stack .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-biosensor-layer-stack .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-biosensor-layer-stack .ltx { font: 700 17px "Times New Roman", Times, serif; text-anchor: middle; }
+    #svg-biosensor-layer-stack .side { font: 16px "Times New Roman", Times, serif; fill: var(--text); }
+    #svg-biosensor-layer-stack .lay { stroke-width: 1.5; stroke-dasharray: 5 4; fill-opacity: 0.12; }
+    #svg-biosensor-layer-stack .l-blk { fill: var(--c-orange); stroke: var(--c-orange); }
+    #svg-biosensor-layer-stack .l-bio { fill: var(--accent); stroke: var(--accent); }
+    #svg-biosensor-layer-stack .l-lnk { fill: var(--c-teal); stroke: var(--c-teal); }
+    #svg-biosensor-layer-stack .l-nan { fill: var(--c-green); stroke: var(--c-green); }
+    #svg-biosensor-layer-stack .l-ele { fill: var(--text); stroke: var(--text); }
+    #svg-biosensor-layer-stack .t-blk { fill: var(--c-orange); }
+    #svg-biosensor-layer-stack .t-bio { fill: var(--accent); }
+    #svg-biosensor-layer-stack .t-lnk { fill: var(--c-teal); }
+    #svg-biosensor-layer-stack .t-nan { fill: var(--c-green); }
+    #svg-biosensor-layer-stack .t-ele { fill: var(--text); }
+    #svg-biosensor-layer-stack .arr { stroke: var(--link); stroke-width: 2; fill: none; marker-end: url(#svg-biosensor-layer-stack-head); }
+    #svg-biosensor-layer-stack .head { fill: var(--link); }
+  </style>
+
+  <defs>
+    <marker id="svg-biosensor-layer-stack-head" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto">
+      <path class="head" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+  </defs>
+
+  <text class="ttl" x="360" y="30">Layered architecture of a biosensor surface</text>
+
+  <rect class="lay l-blk" x="150" y="62" width="360" height="36" rx="4"/>
+  <text class="ltx t-blk" x="330" y="86">Blocking agent</text>
+
+  <rect class="lay l-bio" x="150" y="104" width="360" height="40" rx="4"/>
+  <text class="ltx t-bio" x="330" y="130">Bioreceptor</text>
+
+  <rect class="lay l-lnk" x="150" y="150" width="360" height="36" rx="4"/>
+  <text class="ltx t-lnk" x="330" y="174">Linker chemistry</text>
+
+  <rect class="lay l-nan" x="150" y="192" width="360" height="40" rx="4"/>
+  <text class="ltx t-nan" x="330" y="218">Nanomaterial</text>
+
+  <rect class="lay l-ele" x="150" y="238" width="360" height="40" rx="4"/>
+  <text class="ltx t-ele" x="330" y="264">Electrode / transducer</text>
+
+  <line class="arr" x1="546" y1="276" x2="546" y2="68"/>
+  <text class="side" x="562" y="166">Built and</text>
+  <text class="side" x="562" y="186">verified layer</text>
+  <text class="side" x="562" y="206">by layer</text>
+
+  <text class="cap" x="330" y="306">Schematic; layer thicknesses not to scale.</text>
+
+</svg>
+
+<style>
+  .bs-table { border-collapse: collapse; width: 100%; margin: 1.5rem 0; color: var(--text); background: transparent; }
+  .bs-table th, .bs-table td { border: 1px solid var(--rule); padding: 0.45rem 0.6rem; text-align: left; vertical-align: top; }
+  .bs-table th { background: var(--code-bg); font-weight: 700; }
+  .bs-table .ex { display: block; font-weight: 400; color: var(--text); }
+</style>
+
+<table class="bs-table">
+  <tr>
+    <th>Layer (top to bottom)</th>
+    <th>Question to answer</th>
+    <th>Main techniques</th>
+  </tr>
+  <tr>
+    <th scope="row">Blocking agent<span class="ex">BSA, casein, ethanolamine</span></th>
+    <td>Are the leftover sites covered?</td>
+    <td>EIS, FTIR</td>
+  </tr>
+  <tr>
+    <th scope="row">Bioreceptor<span class="ex">Antibody, enzyme, DNA probe, aptamer</span></th>
+    <td>Is it attached, how much, and is it intact?</td>
+    <td>FTIR, XPS, Raman, SEM, TEM</td>
+  </tr>
+  <tr>
+    <th scope="row">Linker chemistry<span class="ex">EDC/NHS, APTES, cysteamine, glutaraldehyde</span></th>
+    <td>Did the coupling chemistry work?</td>
+    <td>FTIR, XPS</td>
+  </tr>
+  <tr>
+    <th scope="row">Nanomaterial<span class="ex">AuNPs, rGO, CNTs, metal oxides, MXenes</span></th>
+    <td>Right phase, size and shape?</td>
+    <td>XRD, Raman, SEM, TEM</td>
+  </tr>
+  <tr>
+    <th scope="row">Electrode / transducer<span class="ex">Glassy carbon, screen-printed, gold, ITO</span></th>
+    <td>Is the surface clean and reproducible?</td>
+    <td>CV, SEM</td>
+  </tr>
+</table>
+
+<ul>
+  <li><strong>Blocking agent:</strong> covers the remaining free sites on the surface so that other molecules in the sample do not bind non-specifically and produce a false signal.</li>
+  <li><strong>CV and EIS:</strong> electrochemical checks. CV of a redox probe shows whether the bare electrode is clean and gives reproducible peaks; EIS tracks the charge-transfer resistance, which changes as each (largely insulating) organic layer is added, so it confirms complete coverage by the blocking agent.</li>
+</ul>
+
+<h3>Nanomaterials</h3>
+
+<h4>Four ways nanomaterials boost the signal</h4>
+
+<ul>
+  <li>
+    <strong>More surface area:</strong> more bioreceptors per \(\text{mm}^2\), so more binding events add to the signal.<br>
+    <em>Examples:</em> graphene/rGO, CNTs, nanoporous gold, MOFs.
+  </li>
+  <li>
+    <strong>Faster electron transfer:</strong> conductive networks lower the charge-transfer resistance \(R_{\text{ct}}\) and give sharper, taller voltammetric peaks.<br>
+    <em>Examples:</em> AuNPs, CNTs, rGO, MXenes.
+  </li>
+  <li>
+    <strong>Catalysis:</strong> catalysts and nanozymes (nanomaterials with enzyme-like activity) lower the overpotential, for example for \(\mathrm{H_2O_2}\) produced by oxidase enzymes, so the product can be detected at a lower applied potential.<br>
+    <em>Examples:</em> Pt NPs, Prussian blue, \(\mathrm{CeO_2}\), \(\mathrm{Fe_3O_4}\).
+  </li>
+  <li>
+    <strong>Optical and label amplification:</strong> plasmons (LSPR, SERS) and bright labels turn one binding event into a large signal.<br>
+    <em>Examples:</em> Au and Ag NPs, quantum dots, carbon dots.
+  </li>
+</ul>
+
+<h4>Common nanomaterials and their fingerprints</h4>
+
+<table class="bs-table">
+  <tr>
+    <th>Material</th>
+    <th>Main role</th>
+    <th>How bioreceptors attach</th>
+    <th>Characterization fingerprint</th>
+  </tr>
+  <tr>
+    <th scope="row">Gold NPs</th>
+    <td>Conductivity, LSPR and SERS</td>
+    <td>\(\mathrm{Au{-}S}\) bond (thiols, cysteamine)</td>
+    <td>LSPR \(\approx 520\ \text{nm}\) · XRD (111) at \(38.2^\circ\) · \(d_{111} = 0.235\ \text{nm}\) · \(\text{Au } 4f\) at \(84.0\ \text{eV}\)</td>
+  </tr>
+  <tr>
+    <th scope="row">Graphene / rGO</th>
+    <td>Surface area, conductivity</td>
+    <td>\(\pi\)–\(\pi\) stacking; EDC/NHS on \(\mathrm{-COOH}\)</td>
+    <td>Raman D \(\approx 1350\), G \(\approx 1590\ \text{cm}^{-1}\) · XRD rGO \(24\text{–}26^\circ\), GO \(10\text{–}11^\circ\)</td>
+  </tr>
+  <tr>
+    <th scope="row">Carbon nanotubes</th>
+    <td>Conductivity, electrocatalysis</td>
+    <td>EDC/NHS on acid-oxidized \(\mathrm{-COOH}\)</td>
+    <td>Raman RBM \(100\text{–}300\ \text{cm}^{-1}\) (SWCNT), D and G bands · TEM tubes, \(0.34\ \text{nm}\) wall spacing</td>
+  </tr>
+  <tr>
+    <th scope="row">ZnO and other oxides</th>
+    <td>Protein adsorption, stability</td>
+    <td>Electrostatic (ZnO \(\mathrm{pI} \approx 9.5\)); APTES</td>
+    <td>XRD wurtzite (100) \(31.8^\circ\), (002) \(34.4^\circ\), (101) \(36.3^\circ\) · Raman \(\approx 437\ \text{cm}^{-1}\)</td>
+  </tr>
+  <tr>
+    <th scope="row">\(\mathrm{MoS_2}\) and MXenes</th>
+    <td>Large area; MXene conductivity</td>
+    <td>Adsorption; surface \(\mathrm{-OH}\) groups (MXene)</td>
+    <td>\(\mathrm{MoS_2}\) Raman \(\approx 383\) and \(408\ \text{cm}^{-1}\) · \(\mathrm{Ti_3C_2T_x}\) XRD (002) \(\approx 6\text{–}9^\circ\)</td>
+  </tr>
+</table>
+
+<p>
+XRD angles are \(2\theta\) values for Cu K\(\alpha\) radiation
+(\(\lambda = 0.15406\ \text{nm}\)); typical values shift with size, doping and strain.
+The listed values are consistent with Bragg's law, for example for the Au (111) peak:
+</p>
+
+\[
+d = \frac{\lambda}{2\sin\theta} = \frac{0.15406\ \text{nm}}{2\sin(19.1^\circ)} \approx 0.235\ \text{nm}
+\]
+
+<ul>
+  <li><strong>GO vs rGO:</strong> oxygen groups between the sheets of GO widen the interlayer spacing, so its (002) peak sits at a low angle (\(10\text{–}11^\circ\)); reduction removes them and the peak moves back towards \(24\text{–}26^\circ\).</li>
+  <li><strong>ZnO:</strong> because its isoelectric point is high (\(\approx 9.5\)), ZnO is positively charged at physiological pH and binds proteins of low isoelectric point electrostatically.</li>
+</ul>
+
+<h3>The Toolbox</h3>
+
+<h4>Six techniques, two kinds of question</h4>
+
+<p>
+The six techniques fall into two groups: <strong>chemistry</strong> techniques
+answer <em>what is on the surface?</em>, and <strong>structure</strong>
+techniques answer <em>what does it look like?</em>
+</p>
+
+<table class="bs-table">
+  <tr>
+    <th>Question</th>
+    <th>Technique</th>
+    <th>Probe \(\rightarrow\) signal</th>
+    <th>What it reveals</th>
+  </tr>
+  <tr>
+    <th scope="rowgroup" rowspan="3">Chemistry:<br>what is on the surface?</th>
+    <td><strong>FTIR</strong></td>
+    <td>Infrared \(\rightarrow\) absorbed by bonds</td>
+    <td>Functional groups: protein amide bands, DNA phosphate, linker bands</td>
+  </tr>
+  <tr>
+    <td><strong>Raman</strong></td>
+    <td>Laser \(\rightarrow\) inelastic scattering</td>
+    <td>Carbon structure (D and G bands); biomolecules via SERS</td>
+  </tr>
+  <tr>
+    <td><strong>XPS</strong></td>
+    <td>X-rays \(\rightarrow\) photoelectrons</td>
+    <td>Elements and chemical states in the top \(5\text{–}10\ \text{nm}\): N, S, P</td>
+  </tr>
+  <tr>
+    <th scope="rowgroup" rowspan="3">Structure:<br>what does it look like?</th>
+    <td><strong>XRD</strong></td>
+    <td>X-rays \(\rightarrow\) diffraction</td>
+    <td>Crystal phase and crystallite size of the nanomaterial</td>
+  </tr>
+  <tr>
+    <td><strong>SEM</strong></td>
+    <td>Electron beam \(\rightarrow\) surface electrons</td>
+    <td>Morphology and coverage; EDS element maps</td>
+  </tr>
+  <tr>
+    <td><strong>TEM</strong></td>
+    <td>Electrons through a thin sample</td>
+    <td>Particle size, lattice fringes, protein shell</td>
+  </tr>
+</table>
+
+<ul>
+  <li><strong>XPS markers:</strong> N indicates protein (amide and amine groups), S indicates thiol or cysteamine linkers, and P indicates the phosphate backbone of DNA probes. Their appearance after each step is direct evidence of immobilization.</li>
+  <li><strong>TEM protein shell:</strong> a thin, low-contrast layer around a nanoparticle shows that the bioreceptor has coated it.</li>
+</ul>
+
+<h3>The Golden Rule</h3>
+
+<h4>Compare before and after every step</h4>
+
+<p>
+Immobilization is shown by what <strong>changes</strong> when the bioreceptor is
+added: same surface, same instrument settings, next to a control. A single
+spectrum or image on its own proves little; the evidence is the difference
+between the measurement before and after the step.
+</p>
+
+<p>
+<strong>Control:</strong> the same surface taken through every step except the
+bioreceptor, or with a non-specific protein. The control separates changes
+caused by the bioreceptor from changes caused by the reagents, washing or
+handling.
+</p>
+
+<style>
+  .bs-table { border-collapse: collapse; width: 100%; margin: 1.5rem 0; color: var(--text); background: transparent; }
+  .bs-table th, .bs-table td { border: 1px solid var(--rule); padding: 0.45rem 0.6rem; text-align: left; vertical-align: top; }
+  .bs-table th { background: var(--code-bg); font-weight: 700; }
+</style>
+
+<h3>Technique 1 · FTIR</h3>
+
+<h4>FTIR reads the bonds on the surface</h4>
+
+<ul>
+  <li>Infrared light excites bond vibrations; each functional group absorbs at its own wavenumber.</li>
+  <li><strong>ATR mode</strong> (attenuated total reflectance) reads a thin film pressed on a crystal, which makes it ideal for modified electrodes. The IR beam is totally internally reflected inside the crystal, and at each reflection an evanescent wave penetrates about \(0.5\text{–}2\ \mu\text{m}\) into the sample film on top.</li>
+  <li><strong>Look for:</strong> bioreceptor bands that appear, and linker bands that appear and then react away.</li>
+</ul>
+
+<svg id="svg-atr-ftir" viewBox="0 0 720 275" width="100%" role="img"
+     aria-label="ATR-FTIR: infrared beam reflecting inside a crystal, probing a sample film by evanescent waves"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-atr-ftir { --c-green: #1f7a4d; --c-orange: #b45309; --c-teal: #0f766e; }
+    @media (prefers-color-scheme: dark) {
+      #svg-atr-ftir { --c-green: #5fd09a; --c-orange: #f0a35e; --c-teal: #5eead4; }
+    }
+    #svg-atr-ftir .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-atr-ftir .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-atr-ftir .txt { font: 16px "Times New Roman", Times, serif; fill: var(--text); }
+    #svg-atr-ftir .t-or { fill: var(--c-orange); font-weight: 700; }
+    #svg-atr-ftir .t-gr { fill: var(--c-green); }
+    #svg-atr-ftir .crys { fill: var(--c-teal); fill-opacity: 0.1; stroke: var(--c-teal); stroke-width: 1.5; stroke-dasharray: 5 4; }
+    #svg-atr-ftir .film { fill: var(--c-green); fill-opacity: 0.12; stroke: var(--c-green); stroke-width: 1.5; stroke-dasharray: 5 4; }
+    #svg-atr-ftir .eva { fill: var(--c-orange); fill-opacity: 0.15; stroke: var(--c-orange); stroke-width: 1.2; stroke-dasharray: 3 3; }
+    #svg-atr-ftir .beam { stroke: var(--c-orange); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; fill: none; marker-end: url(#svg-atr-ftir-head); }
+    #svg-atr-ftir .head { fill: var(--c-orange); }
+    #svg-atr-ftir .lead { stroke: var(--muted); stroke-width: 1.2; fill: none; }
+    #svg-atr-ftir .lbl {
+      width: 100%; height: 100%; display: flex; align-items: center;
+      justify-content: center; font: 16px/1 "Times New Roman", Times, serif;
+      color: var(--text); white-space: nowrap;
+    }
+    #svg-atr-ftir .lbl.or { color: var(--c-orange); }
+    #svg-atr-ftir .lbl.te { color: var(--c-teal); }
+  </style>
+
+  <defs>
+    <marker id="svg-atr-ftir-head" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto">
+      <path class="head" d="M0 0 L10 5 L0 10 z"/>
+    </marker>
+  </defs>
+
+  <text class="ttl" x="360" y="28">Attenuated total reflectance (ATR) sampling</text>
+
+  <foreignObject x="175" y="46" width="320" height="26" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl or">\( \text{Evanescent wave probes} \approx 0.5\text{–}2\ \mu\text{m} \)</div>
+  </foreignObject>
+  <line class="lead" x1="335" y1="74" x2="335" y2="96"/>
+
+  <rect class="film" x="170" y="84" width="330" height="26" rx="3"/>
+  <text class="txt t-gr" x="510" y="103">Sample film</text>
+
+  <polygon class="crys" points="120,110 600,110 520,190 200,190"/>
+
+  <ellipse class="eva" cx="195" cy="104" rx="22" ry="9"/>
+  <ellipse class="eva" cx="335" cy="104" rx="22" ry="9"/>
+  <ellipse class="eva" cx="475" cy="104" rx="22" ry="9"/>
+
+  <polyline class="beam" points="60,190 160,150 195,110 265,190 335,110 405,190 475,110 533,177 636,215"/>
+
+  <text class="txt t-or" x="56" y="214">IR in</text>
+  <text class="txt" x="640" y="242" text-anchor="middle">To detector</text>
+
+  <foreignObject x="200" y="198" width="320" height="26" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl te">\( \text{ATR crystal (diamond, } \mathrm{ZnSe} \text{ or } \mathrm{Ge}\text{)} \)</div>
+  </foreignObject>
+
+  <text class="cap" x="360" y="264">Schematic: total internal reflection in the crystal; each reflection probes the film above it.</text>
+
+</svg>
+
+<h4>Marker bands</h4>
+
+<table class="bs-table">
+  <tr>
+    <th>Band and origin</th>
+    <th>\(\text{cm}^{-1}\)</th>
+  </tr>
+  <tr>
+    <th scope="row">Amide I: \(\mathrm{C{=}O}\) stretch of the peptide bond</th>
+    <td>\(\approx 1650\)</td>
+  </tr>
+  <tr>
+    <th scope="row">Amide II: \(\mathrm{N{-}H}\) bend + \(\mathrm{C{-}N}\) stretch</th>
+    <td>\(\approx 1540\)</td>
+  </tr>
+  <tr>
+    <th scope="row">Amide A: \(\mathrm{N{-}H}\) stretch (overlaps \(\mathrm{O{-}H}\))</th>
+    <td>\(\approx 3300\)</td>
+  </tr>
+  <tr>
+    <th scope="row">\(\mathrm{PO_2^-}\) of DNA or aptamer backbone</th>
+    <td>\(\approx 1225\) and \(1085\)</td>
+  </tr>
+  <tr>
+    <th scope="row">NHS ester (activated \(\mathrm{-COOH}\))</th>
+    <td>\(\approx 1815,\ 1785,\ 1740\)</td>
+  </tr>
+  <tr>
+    <th scope="row">\(\mathrm{-COOH}\) \(\mathrm{C{=}O}\) stretch</th>
+    <td>\(\approx 1700\text{–}1730\)</td>
+  </tr>
+  <tr>
+    <th scope="row">\(\mathrm{Si{-}O{-}Si}\) of an APTES layer</th>
+    <td>\(\approx 1000\text{–}1100\)</td>
+  </tr>
+  <tr>
+    <th scope="row">\(\mathrm{S{-}H}\) of free thiol (gone once bound to Au)</th>
+    <td>\(\approx 2550\)</td>
+  </tr>
+</table>
+
+<p>
+Typical band positions; exact values shift with environment. The NHS-ester and
+\(\mathrm{S{-}H}\) bands are examples of linker bands that appear and then react
+away: the NHS ester is consumed when the bioreceptor's amine groups couple to it,
+and the \(\mathrm{S{-}H}\) band disappears once the thiol binds to gold.
+</p>
+
+<h4>Reading FTIR: amide bands appear</h4>
+
+<svg id="svg-ftir-amide" viewBox="0 0 720 404" width="100%" role="img"
+     aria-label="Schematic FTIR spectra of rGO-COOH before and after antibody immobilization, showing new amide I and II bands"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-ftir-amide .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-ftir-amide .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-ftir-amide .tick { font: 14px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-ftir-amide .ylab { font: 14px "Times New Roman", Times, serif; fill: var(--muted); }
+    #svg-ftir-amide .txt { font: 16px "Times New Roman", Times, serif; text-anchor: middle; paint-order: stroke; stroke: var(--bg); stroke-width: 4px; }
+    #svg-ftir-amide .t-ab { fill: var(--link); font-weight: 700; }
+    #svg-ftir-amide .t-ct { fill: var(--muted); }
+    #svg-ftir-amide .axis { stroke: var(--text); stroke-width: 1.4; fill: none; }
+    #svg-ftir-amide .tk { stroke: var(--text); stroke-width: 1.2; }
+    #svg-ftir-amide .band { fill: var(--text); fill-opacity: 0.08; stroke: var(--muted); stroke-width: 1; stroke-dasharray: 4 4; }
+    #svg-ftir-amide .sp-ab { stroke: var(--link); stroke-width: 2.5; stroke-linejoin: round; fill: none; }
+    #svg-ftir-amide .sp-ct { stroke: var(--muted); stroke-width: 2.2; stroke-linejoin: round; fill: none; }
+    #svg-ftir-amide .lbl {
+      width: 100%; height: 100%; display: flex; align-items: center;
+      justify-content: center; font: 16px/1 "Times New Roman", Times, serif;
+      color: var(--text); white-space: nowrap;
+    }
+    #svg-ftir-amide .lbl.ab { color: var(--link); font-weight: 700; }
+  </style>
+
+  <text class="ttl" x="360" y="28">FTIR before and after antibody immobilization</text>
+  <text class="ylab" x="80" y="54">Absorbance (offset)</text>
+
+  <rect class="band" x="509" y="95" width="38" height="223"/>
+
+  <foreignObject x="390" y="66" width="130" height="24" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl ab">\( \text{Amide I} \approx 1650 \)</div>
+  </foreignObject>
+  <foreignObject x="545" y="66" width="130" height="24" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl ab">\( \text{Amide II} \approx 1540 \)</div>
+  </foreignObject>
+  <foreignObject x="110" y="100" width="200" height="24" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl">\( \mathrm{N{-}H}\,/\,\mathrm{O{-}H} \approx 3300 \)</div>
+  </foreignObject>
+
+  <path class="sp-ab" d="M80 170 L150 170 C175 170 190 130 210 130 C230 130 245 170 268 170 L276 170 Q281 160 286 170 L506 170 C512 170 514 100 518.7 100 C523 100 525 150 529 150 C533 150 535 120 539 120 C543 120 545 170 551 170 L580 170 Q593 140 606 170 L616 170 Q628 148 640 170"/>
+  <text class="txt t-ab" x="380" y="160">+ antibody</text>
+
+  <path class="sp-ct" d="M80 290 L150 290 C175 290 190 268 210 268 C230 268 245 290 268 290 L506 290 Q511 274 516 290 L530 290 Q536 274 542 290 L580 290 Q593 272 606 290 L616 290 Q628 272 640 290"/>
+  <text class="txt t-ct" x="380" y="280">rGO–COOH only</text>
+
+  <line class="axis" x1="80" y1="320" x2="640" y2="320"/>
+  <line class="tk" x1="80" y1="320" x2="80" y2="326"/>
+  <line class="tk" x1="266.7" y1="320" x2="266.7" y2="326"/>
+  <line class="tk" x1="453.3" y1="320" x2="453.3" y2="326"/>
+  <line class="tk" x1="546.7" y1="320" x2="546.7" y2="326"/>
+  <line class="tk" x1="640" y1="320" x2="640" y2="326"/>
+  <text class="tick" x="80" y="342">4000</text>
+  <text class="tick" x="266.7" y="342">3000</text>
+  <text class="tick" x="453.3" y="342">2000</text>
+  <text class="tick" x="546.7" y="342">1500</text>
+  <text class="tick" x="640" y="342">1000</text>
+  <foreignObject x="260" y="348" width="200" height="24" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl">\( \text{Wavenumber } (\text{cm}^{-1}) \)</div>
+  </foreignObject>
+
+  <text class="cap" x="360" y="392">Schematic spectra for teaching, not measured data. Shaded band: amide region.</text>
+
+</svg>
+
+<p><strong>What changed?</strong></p>
+
+<ul>
+  <li>Strong amide I and II bands appear only after the antibody step: protein is now on the surface.</li>
+  <li>The amide I shape reflects folding: \(\alpha\)-helix \(\approx 1655\), \(\beta\)-sheet \(\approx 1630\ \text{cm}^{-1}\). A retained band shape therefore also suggests that the protein has not unfolded.</li>
+  <li><strong>Caution:</strong> water bends at \(\approx 1640\ \text{cm}^{-1}\), on top of amide I. Measure dry films or subtract water before claiming amide I.</li>
+</ul>
+
+<h3>Technique 2 · Raman</h3>
+
+<h4>Raman: a fingerprint for carbon materials</h4>
+
+<svg id="svg-raman-rgo" viewBox="0 0 720 410" width="100%" role="img"
+     aria-label="Schematic Raman spectra of rGO before and after antibody grafting, showing D, G and 2D bands"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-raman-rgo .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-raman-rgo .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-raman-rgo .tick { font: 14px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-raman-rgo .ylab { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: end; }
+    #svg-raman-rgo .txt { font: 16px "Times New Roman", Times, serif; text-anchor: middle; paint-order: stroke; stroke: var(--bg); stroke-width: 4px; }
+    #svg-raman-rgo .t-ab { fill: var(--link); font-weight: 700; }
+    #svg-raman-rgo .t-ct { fill: var(--muted); }
+    #svg-raman-rgo .axis { stroke: var(--text); stroke-width: 1.4; fill: none; }
+    #svg-raman-rgo .tk { stroke: var(--text); stroke-width: 1.2; }
+    #svg-raman-rgo .sp-ab { stroke: var(--link); stroke-width: 2.5; stroke-linejoin: round; fill: none; }
+    #svg-raman-rgo .sp-ct { stroke: var(--muted); stroke-width: 2.2; stroke-linejoin: round; fill: none; }
+    #svg-raman-rgo .lbl {
+      width: 100%; height: 100%; display: flex; align-items: center;
+      justify-content: center; font: 16px/1 "Times New Roman", Times, serif;
+      color: var(--text); white-space: nowrap;
+    }
+    #svg-raman-rgo .lbl.ab { color: var(--link); }
+    #svg-raman-rgo .lbl.ct { color: var(--muted); }
+  </style>
+
+  <text class="ttl" x="360" y="28">Raman spectra of rGO before and after antibody grafting</text>
+  <text class="ylab" x="640" y="54">Intensity (offset)</text>
+
+  <foreignObject x="128" y="50" width="100" height="24" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl">\( \mathrm{D} \approx 1350 \)</div>
+  </foreignObject>
+  <foreignObject x="240" y="66" width="100" height="24" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl">\( \mathrm{G} \approx 1590 \)</div>
+  </foreignObject>
+  <foreignObject x="290" y="104" width="140" height="24" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl ab">\( I_D/I_G \approx 1.2 \)</div>
+  </foreignObject>
+  <foreignObject x="503" y="118" width="100" height="24" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl">\( \mathrm{2D} \approx 2690 \)</div>
+  </foreignObject>
+
+  <path class="sp-ab" d="M80 170 L160 170 C170 170 173 80 178 80 C183 80 186 170 196 168 L230 168 C238 168 241 95 245 95 C249 95 252 170 262 170 L510 170 C530 170 540 152 553 152 C566 152 576 170 590 170 Q605 162 620 162 Q632 162 640 170"/>
+  <text class="txt t-ab" x="450" y="160">+ antibody</text>
+
+  <foreignObject x="290" y="244" width="140" height="24" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl ct">\( I_D/I_G \approx 0.95 \)</div>
+  </foreignObject>
+
+  <path class="sp-ct" d="M80 300 L160 300 C170 300 173 234 178 234 C183 234 186 300 196 298 L230 298 C238 298 241 230 245 230 C249 230 252 300 262 300 L510 300 C530 300 540 286 553 286 C566 286 576 300 590 300 Q605 293 620 293 Q632 293 640 300"/>
+  <text class="txt t-ct" x="450" y="290">rGO only</text>
+
+  <line class="axis" x1="80" y1="330" x2="640" y2="330"/>
+  <line class="tk" x1="80" y1="330" x2="80" y2="336"/>
+  <line class="tk" x1="220" y1="330" x2="220" y2="336"/>
+  <line class="tk" x1="360" y1="330" x2="360" y2="336"/>
+  <line class="tk" x1="500" y1="330" x2="500" y2="336"/>
+  <line class="tk" x1="640" y1="330" x2="640" y2="336"/>
+  <text class="tick" x="80" y="352">1000</text>
+  <text class="tick" x="220" y="352">1500</text>
+  <text class="tick" x="360" y="352">2000</text>
+  <text class="tick" x="500" y="352">2500</text>
+  <text class="tick" x="640" y="352">3000</text>
+  <foreignObject x="260" y="358" width="200" height="24" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl">\( \text{Raman shift } (\text{cm}^{-1}) \)</div>
+  </foreignObject>
+
+  <text class="cap" x="360" y="400">Schematic spectra for teaching, not measured data.</text>
+
+</svg>
+
+<ul>
+  <li>Laser light scatters inelastically; the energy shift equals a vibration frequency.</li>
+  <li><strong>Carbon:</strong> D band (defects, \(sp^3\)) and G band (\(sp^2\) lattice). Covalent grafting converts \(sp^2\) carbon to \(sp^3\) at the attachment sites and therefore raises \(I_D/I_G\) (here from \(\approx 0.95\) to \(\approx 1.2\)).</li>
+  <li><strong>Proteins</strong> scatter weakly (phenylalanine \(1003\ \text{cm}^{-1}\)); SERS on Au or Ag boosts them.</li>
+  <li>Water barely scatters, so wet samples work; watch for fluorescence and laser heating.</li>
+</ul>
+
+<h3>Technique 3 · XPS</h3>
+
+<h4>XPS: which elements are on top?</h4>
+
+<svg id="svg-xps-survey" viewBox="0 0 720 398" width="100%" role="img"
+     aria-label="Schematic XPS survey spectra of AuNP/rGO before and after antibody immobilization, showing a new N 1s peak and weaker Au peaks"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-xps-survey .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-xps-survey .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-xps-survey .tick { font: 14px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-xps-survey .txt { font: 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; paint-order: stroke; stroke: var(--bg); stroke-width: 4px; }
+    #svg-xps-survey .pk { font-weight: 700; }
+    #svg-xps-survey .t-ab { fill: var(--link); font-weight: 700; }
+    #svg-xps-survey .t-ct { fill: var(--muted); }
+    #svg-xps-survey .t-new { fill: var(--accent); font-weight: 700; }
+    #svg-xps-survey .start { text-anchor: start; }
+    #svg-xps-survey .axis { stroke: var(--text); stroke-width: 1.4; fill: none; }
+    #svg-xps-survey .tk { stroke: var(--text); stroke-width: 1.2; }
+    #svg-xps-survey .band { fill: var(--accent); fill-opacity: 0.12; stroke: var(--accent); stroke-width: 1; stroke-dasharray: 4 4; }
+    #svg-xps-survey .sp-ab { stroke: var(--link); stroke-width: 2.2; stroke-linejoin: round; fill: none; }
+    #svg-xps-survey .sp-ct { stroke: var(--muted); stroke-width: 2.2; stroke-linejoin: round; fill: none; }
+  </style>
+
+  <text class="ttl" x="360" y="28">XPS survey spectra before and after antibody immobilization</text>
+
+  <text class="txt pk" x="593" y="62">Au 4f</text>
+  <text class="txt pk" x="342" y="106">O 1s</text>
+  <text class="txt pk" x="440" y="110">Au 4d</text>
+  <text class="txt pk" x="492" y="106">C 1s</text>
+
+  <path class="sp-ct" d="M80 150 L273 150 L276 142 L279 150 L323 150 L326 138 L329 150 L339 150 L342.6 115 L346 150 L439 150 L442 120 L445 150 L449 150 L452 124 L455 150 L478 150 L481 115 L484 150 L590 150 L593 70 L596 165 L640 165"/>
+  <text class="txt t-ct start" x="100" y="142">AuNP/rGO</text>
+
+  <rect class="band" x="408" y="200" width="16" height="110"/>
+  <text class="txt t-new" x="416" y="192">N 1s (new)</text>
+  <text class="txt" x="593" y="226">Au 4f weaker</text>
+
+  <path class="sp-ab" d="M80 280 L273 280 L276 272 L279 280 L323 280 L326 268 L329 280 L339 280 L342.6 235 L346 280 L413 280 L416 250 L419 280 L439 280 L442 265 L445 280 L449 280 L452 267 L455 280 L478 280 L481 235 L484 280 L547 280 L550 274 L553 280 L590 280 L593 240 L596 295 L640 295"/>
+  <text class="txt t-ab start" x="100" y="272">+ antibody</text>
+
+  <line class="axis" x1="80" y1="320" x2="640" y2="320"/>
+  <line class="tk" x1="80" y1="320" x2="80" y2="326"/>
+  <line class="tk" x1="192" y1="320" x2="192" y2="326"/>
+  <line class="tk" x1="304" y1="320" x2="304" y2="326"/>
+  <line class="tk" x1="416" y1="320" x2="416" y2="326"/>
+  <line class="tk" x1="528" y1="320" x2="528" y2="326"/>
+  <line class="tk" x1="640" y1="320" x2="640" y2="326"/>
+  <text class="tick" x="80" y="342">1000</text>
+  <text class="tick" x="192" y="342">800</text>
+  <text class="tick" x="304" y="342">600</text>
+  <text class="tick" x="416" y="342">400</text>
+  <text class="tick" x="528" y="342">200</text>
+  <text class="tick" x="640" y="342">0</text>
+  <text class="txt" x="360" y="364">Binding energy (eV)</text>
+
+  <text class="cap" x="360" y="388">Schematic survey spectra for teaching, not measured data. Grey: before; blue: after.</text>
+
+</svg>
+
+<ul>
+  <li>X-rays eject core electrons; their binding energy identifies each element and its bonding.</li>
+  <li>Only the top \(5\text{–}10\ \text{nm}\) is probed, exactly where the bioreceptor sits.</li>
+  <li><strong>Evidence:</strong> a new N 1s peak (protein, DNA), P 2p for DNA, S 2p for thiol linkers, and weaker substrate peaks. The substrate (Au) peaks weaken because photoelectrons from below must pass through the new organic layer and are partly attenuated.</li>
+</ul>
+
+<h3>Technique 4 · XRD</h3>
+
+<h4>XRD confirms the crystalline nanomaterial</h4>
+
+<svg id="svg-xrd-aunp" viewBox="0 0 720 410" width="100%" role="img"
+     aria-label="Schematic XRD patterns of AuNP/rGO before and after antibody immobilization: same peak positions, lower intensity, broad amorphous hump"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-xrd-aunp .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-xrd-aunp .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-xrd-aunp .tick { font: 14px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-xrd-aunp .txt { font: 16px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; paint-order: stroke; stroke: var(--bg); stroke-width: 4px; }
+    #svg-xrd-aunp .pk { font-weight: 700; }
+    #svg-xrd-aunp .st { text-anchor: start; }
+    #svg-xrd-aunp .en { text-anchor: end; }
+    #svg-xrd-aunp .t-ab { fill: var(--link); }
+    #svg-xrd-aunp .t-ct { fill: var(--muted); }
+    #svg-xrd-aunp .axis { stroke: var(--text); stroke-width: 1.4; fill: none; }
+    #svg-xrd-aunp .tk { stroke: var(--text); stroke-width: 1.2; }
+    #svg-xrd-aunp .sp-ab { stroke: var(--link); stroke-width: 2.5; stroke-linejoin: round; fill: none; }
+    #svg-xrd-aunp .sp-ct { stroke: var(--muted); stroke-width: 2.2; stroke-linejoin: round; fill: none; }
+    #svg-xrd-aunp .lbl {
+      width: 100%; height: 100%; display: flex; align-items: center;
+      justify-content: center; font: 16px/1 "Times New Roman", Times, serif;
+      color: var(--text); white-space: nowrap;
+    }
+  </style>
+
+  <text class="ttl" x="360" y="28">XRD of AuNP/rGO before and after antibody immobilization</text>
+
+  <text class="txt pk st" x="314" y="86">(111)</text>
+  <text class="txt pk st" x="364" y="136">(200)</text>
+  <text class="txt pk en" x="508" y="148">(220)</text>
+  <text class="txt pk en" x="612" y="136">(311)</text>
+  <text class="txt pk" x="200" y="134">rGO (002)</text>
+
+  <path class="sp-ct" d="M80 170 L130 170 C160 170 180 145 200 145 C220 145 240 170 270 170 L302 170 L305.6 75 L309 170 L352 170 L355.2 130 L358.5 170 L513.5 170 L516.8 145 L520 170 L616.7 170 L620 140 L623.3 170 L640 170"/>
+  <text class="txt t-ct" x="440" y="162">AuNP/rGO</text>
+
+  <text class="txt t-ab" x="200" y="238">broad hump from</text>
+  <text class="txt t-ab" x="200" y="256">amorphous protein</text>
+  <text class="txt t-ab" x="440" y="250">same positions, lower intensity</text>
+
+  <path class="sp-ab" d="M80 300 L130 300 C160 300 180 270 200 270 C220 270 240 300 270 300 L302 300 L305.6 230 L309 300 L352 300 L355.2 272 L358.5 300 L513.5 300 L516.8 282 L520 300 L616.7 300 L620 278 L623.3 300 L640 300"/>
+  <text class="txt t-ab pk" x="440" y="292">+ antibody</text>
+
+  <line class="axis" x1="80" y1="330" x2="640" y2="330"/>
+  <line class="tk" x1="80" y1="330" x2="80" y2="336"/>
+  <line class="tk" x1="160" y1="330" x2="160" y2="336"/>
+  <line class="tk" x1="240" y1="330" x2="240" y2="336"/>
+  <line class="tk" x1="320" y1="330" x2="320" y2="336"/>
+  <line class="tk" x1="400" y1="330" x2="400" y2="336"/>
+  <line class="tk" x1="480" y1="330" x2="480" y2="336"/>
+  <line class="tk" x1="560" y1="330" x2="560" y2="336"/>
+  <line class="tk" x1="640" y1="330" x2="640" y2="336"/>
+  <text class="tick" x="80" y="352">10</text>
+  <text class="tick" x="160" y="352">20</text>
+  <text class="tick" x="240" y="352">30</text>
+  <text class="tick" x="320" y="352">40</text>
+  <text class="tick" x="400" y="352">50</text>
+  <text class="tick" x="480" y="352">60</text>
+  <text class="tick" x="560" y="352">70</text>
+  <text class="tick" x="640" y="352">80</text>
+  <foreignObject x="240" y="358" width="240" height="24" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl">\( 2\theta\ (\text{degrees, Cu K}\alpha) \)</div>
+  </foreignObject>
+
+  <text class="cap" x="360" y="400">Schematic patterns for teaching, not measured data.</text>
+
+</svg>
+
+<ul>
+  <li>Bragg's law: each crystal phase gives its own set of peaks.
+    \[
+    n\lambda = 2d\sin\theta
+    \]
+  </li>
+  <li>Confirms fcc gold, rGO stacking or wurtzite ZnO; the crystallite size \(D\) comes from the peak width (Scherrer equation):
+    \[
+    D = \frac{0.9\,\lambda}{\beta\cos\theta}
+    \]
+    where \(\beta\) is the peak width (full width at half maximum, in radians) and \(0.9\) is the shape factor. Broader peaks mean smaller crystallites.
+  </li>
+  <li><strong>Bioreceptors are amorphous:</strong> expect the same peaks, slightly weaker (plus a broad hump). XRD supports immobilization but cannot prove it.</li>
+</ul>
+
+<h3>Technique 5 · SEM</h3>
+
+<h4>SEM shows how the surface changes</h4>
+
+<svg id="svg-sem-surface" viewBox="0 0 720 400" width="100%" role="img"
+     aria-label="Schematic SEM views: AuNPs on wrinkled rGO before, and the same features blurred under a globular antibody coating after"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-sem-surface { --c-orange: #b45309; }
+    @media (prefers-color-scheme: dark) {
+      #svg-sem-surface { --c-orange: #f0a35e; }
+    }
+    #svg-sem-surface .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-sem-surface .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-sem-surface .capb { font: 700 14px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-sem-surface .txt { font: 14px "Times New Roman", Times, serif; fill: var(--text); }
+    #svg-sem-surface .frame { fill: none; stroke: var(--rule); stroke-width: 1.5; stroke-dasharray: 5 4; }
+    #svg-sem-surface .wr { stroke: var(--muted); stroke-width: 4; stroke-linecap: round; fill: none; }
+    #svg-sem-surface .np { fill: var(--c-orange); }
+    #svg-sem-surface .ab { fill: var(--link); fill-opacity: 0.15; stroke: var(--link); stroke-width: 1.2; stroke-dasharray: 3 3; }
+    #svg-sem-surface .sb { stroke: var(--text); stroke-width: 3; }
+  </style>
+
+  <text class="ttl" x="360" y="28">SEM: surface before and after antibody immobilization</text>
+
+  <rect class="frame" x="80" y="50" width="240" height="240"/>
+  <rect class="frame" x="400" y="50" width="240" height="240"/>
+
+  <g id="svg-sem-surface-base">
+    <path class="wr" d="M92 110 Q150 95 210 118 T308 108"/>
+    <path class="wr" d="M110 280 Q100 220 130 175 T150 62"/>
+    <path class="wr" d="M230 280 Q250 230 300 215"/>
+    <circle class="np" cx="100" cy="70" r="4"/>
+    <circle class="np" cx="170" cy="80" r="3"/>
+    <circle class="np" cx="260" cy="70" r="5"/>
+    <circle class="np" cx="300" cy="140" r="4"/>
+    <circle class="np" cx="180" cy="150" r="5"/>
+    <circle class="np" cx="220" cy="190" r="3"/>
+    <circle class="np" cx="120" cy="210" r="4"/>
+    <circle class="np" cx="270" cy="250" r="4"/>
+    <circle class="np" cx="150" cy="250" r="3"/>
+    <circle class="np" cx="200" cy="110" r="4"/>
+    <circle class="np" cx="240" cy="160" r="5"/>
+    <circle class="np" cx="105" cy="150" r="3"/>
+    <circle class="np" cx="290" cy="190" r="4"/>
+  </g>
+
+  <use href="#svg-sem-surface-base" x="320" y="0"/>
+
+  <circle class="ab" cx="450" cy="75" r="12"/>
+  <circle class="ab" cx="500" cy="95" r="14"/>
+  <circle class="ab" cx="560" cy="70" r="11"/>
+  <circle class="ab" cx="615" cy="95" r="13"/>
+  <circle class="ab" cx="430" cy="130" r="12"/>
+  <circle class="ab" cx="490" cy="150" r="14"/>
+  <circle class="ab" cx="545" cy="130" r="12"/>
+  <circle class="ab" cx="600" cy="160" r="13"/>
+  <circle class="ab" cx="460" cy="195" r="12"/>
+  <circle class="ab" cx="520" cy="205" r="14"/>
+  <circle class="ab" cx="580" cy="215" r="11"/>
+  <circle class="ab" cx="430" cy="250" r="12"/>
+  <circle class="ab" cx="490" cy="260" r="12"/>
+  <circle class="ab" cx="610" cy="240" r="12"/>
+
+  <line class="sb" x1="250" y1="280" x2="310" y2="280"/>
+  <text class="txt" x="280" y="272" text-anchor="middle">200 nm</text>
+  <line class="sb" x1="570" y1="280" x2="630" y2="280"/>
+  <text class="txt" x="600" y="272" text-anchor="middle">200 nm</text>
+
+  <text class="capb" x="200" y="312">Before</text>
+  <text class="cap" x="200" y="330">bright AuNPs on wrinkled rGO sheets</text>
+  <text class="capb" x="520" y="312">After antibody</text>
+  <text class="cap" x="520" y="330">features blurred under a globular coating</text>
+
+  <circle class="np" cx="160" cy="356" r="5"/>
+  <text class="txt" x="172" y="361">AuNP</text>
+  <line class="wr" x1="250" y1="356" x2="280" y2="356"/>
+  <text class="txt" x="290" y="361">rGO wrinkle</text>
+  <circle class="ab" cx="420" cy="356" r="9"/>
+  <text class="txt" x="436" y="361">Antibody coating</text>
+
+  <text class="cap" x="360" y="390">Schematic images; replace with your own micrographs.</text>
+
+</svg>
+
+<ul>
+  <li>A focused electron beam scans the surface; secondary electrons map topography down to \(\sim 1\text{–}10\ \text{nm}\).</li>
+  <li>EDS adds element maps (N, S, P), but is only semi-quantitative for light elements.</li>
+  <li>Samples must be dry; a thin Au, Pt or C coat stops charging but can hide fine detail.</li>
+</ul>
+
+<h3>Technique 6 · TEM</h3>
+
+<h4>TEM looks inside single nanoparticles</h4>
+
+<svg id="svg-tem-shell" viewBox="0 0 720 380" width="100%" role="img"
+     aria-label="Schematic TEM views: bare gold nanoparticle with lattice fringes, and the same particle with a faint protein shell"
+     style="display:block;max-width:100%;height:auto;margin:1.5rem auto;">
+
+  <style>
+    #svg-tem-shell .ttl { font: 700 18px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-tem-shell .cap { font: 14px "Times New Roman", Times, serif; fill: var(--muted); text-anchor: middle; }
+    #svg-tem-shell .capb { font: 700 14px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-tem-shell .txt { font: 14px "Times New Roman", Times, serif; fill: var(--text); text-anchor: middle; }
+    #svg-tem-shell .frame { fill: none; stroke: var(--rule); stroke-width: 1.5; stroke-dasharray: 5 4; }
+    #svg-tem-shell .fr { stroke: var(--text); stroke-width: 1.6; }
+    #svg-tem-shell .core { fill: none; stroke: var(--text); stroke-width: 2; }
+    #svg-tem-shell .shell { fill: var(--link); fill-opacity: 0.12; stroke: var(--link); stroke-width: 1.5; stroke-dasharray: 5 4; }
+    #svg-tem-shell .dim { stroke: var(--link); stroke-width: 1.8; fill: none; }
+    #svg-tem-shell .lead { stroke: var(--muted); stroke-width: 1.2; fill: none; }
+    #svg-tem-shell .sb { stroke: var(--text); stroke-width: 3; }
+    #svg-tem-shell .lbl {
+      width: 100%; height: 100%; display: flex; align-items: center;
+      justify-content: center; font: 16px/1 "Times New Roman", Times, serif;
+      color: var(--text); white-space: nowrap;
+    }
+    #svg-tem-shell .lbl.l { justify-content: flex-start; }
+    #svg-tem-shell .lbl.sh { color: var(--link); }
+  </style>
+
+  <defs>
+    <pattern id="svg-tem-shell-fringe" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line class="fr" x1="0" y1="0" x2="0" y2="7"/>
+    </pattern>
+  </defs>
+
+  <text class="ttl" x="360" y="28">TEM: bare and antibody-coated gold nanoparticle</text>
+
+  <rect class="frame" x="80" y="50" width="240" height="240"/>
+  <rect class="frame" x="400" y="50" width="240" height="240"/>
+
+  <foreignObject x="90" y="56" width="170" height="24" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl l">\( d_{111} = 0.235\ \text{nm} \)</div>
+  </foreignObject>
+  <circle cx="200" cy="170" r="60" fill="url(#svg-tem-shell-fringe)"/>
+  <circle class="core" cx="200" cy="170" r="60"/>
+
+  <circle class="shell" cx="520" cy="170" r="90"/>
+  <circle cx="520" cy="170" r="60" fill="url(#svg-tem-shell-fringe)"/>
+  <circle class="core" cx="520" cy="170" r="60"/>
+  <line class="dim" x1="580" y1="170" x2="610" y2="170"/>
+  <line class="dim" x1="580" y1="163" x2="580" y2="177"/>
+  <line class="dim" x1="610" y1="163" x2="610" y2="177"/>
+  <line class="lead" x1="595" y1="166" x2="595" y2="82"/>
+  <foreignObject x="505" y="56" width="130" height="24" overflow="visible">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="lbl sh">\( \text{shell} \approx 5\text{–}10\ \text{nm} \)</div>
+  </foreignObject>
+
+  <line class="sb" x1="250" y1="280" x2="310" y2="280"/>
+  <text class="txt" x="280" y="272">10 nm</text>
+  <line class="sb" x1="570" y1="280" x2="630" y2="280"/>
+  <text class="txt" x="600" y="272">10 nm</text>
+
+  <text class="capb" x="200" y="312">Bare AuNP</text>
+  <text class="cap" x="200" y="330">size, shape and lattice fringes</text>
+  <text class="capb" x="520" y="312">After antibody</text>
+  <text class="cap" x="520" y="330">a faint protein shell</text>
+
+  <text class="cap" x="360" y="366">Schematic, not to scale; replace with your own micrographs. Hatching: lattice fringes.</text>
+
+</svg>
+
+<ul>
+  <li>Electrons pass through a thin sample (\(&lt;100\ \text{nm}\)) on a Cu grid; resolution below \(1\ \text{nm}\).</li>
+  <li>Shows size distribution, shape, lattice fringes and SAED rings (crystallinity). The fringe spacing \(d_{111} = 0.235\ \text{nm}\) matches the Au (111) spacing obtained from XRD.</li>
+  <li>Protein shells are faint (low electron contrast): use negative staining (uranyl acetate or phosphotungstic acid) and a low beam dose.</li>
+</ul>
+
+<h3>Side by Side</h3>
+
+<h4>What each technique can and cannot tell you</h4>
+
+<table class="bs-table">
+  <tr>
+    <th>Technique</th>
+    <th>Probe · depth or resolution</th>
+    <th>Confirms</th>
+    <th>Main limitation</th>
+  </tr>
+  <tr>
+    <th scope="row">FTIR*</th>
+    <td>IR absorption · ATR \(\sim 1\ \mu\text{m}\)</td>
+    <td>Functional groups: amide I/II, phosphate, linker bands</td>
+    <td>Water overlaps amide I; weak for monolayers</td>
+  </tr>
+  <tr>
+    <th scope="row">Raman*</th>
+    <td>Laser scattering · \(\sim 1\ \mu\text{m}\) spot</td>
+    <td>Carbon defects, \(I_D/I_G\); biomolecules by SERS</td>
+    <td>Fluorescence; laser heating</td>
+  </tr>
+  <tr>
+    <th scope="row">XPS*</th>
+    <td>Photoelectrons · top \(5\text{–}10\ \text{nm}\)</td>
+    <td>Elements and bonding: N 1s, S 2p, P 2p, amide C</td>
+    <td>Vacuum; contamination; cost</td>
+  </tr>
+  <tr>
+    <th scope="row">XRD</th>
+    <td>Diffraction · bulk crystal</td>
+    <td>Crystal phase and size of the nanomaterial</td>
+    <td>Cannot see amorphous bioreceptors</td>
+  </tr>
+  <tr>
+    <th scope="row">SEM + EDS</th>
+    <td>Surface electrons · \(\sim 1\text{–}10\ \text{nm}\)</td>
+    <td>Morphology, coverage, element maps</td>
+    <td>Dry, often coated samples</td>
+  </tr>
+  <tr>
+    <th scope="row">TEM</th>
+    <td>Transmitted electrons · \(&lt;1\ \text{nm}\)</td>
+    <td>Particle size, lattice, protein shell</td>
+    <td>Thin samples; beam damage</td>
+  </tr>
+</table>
+
+<p>* FTIR, Raman and XPS give <strong>direct chemical evidence</strong> of immobilization; XRD, SEM and TEM give structural, supporting evidence.</p>
+
+<h3>Fast, Cheap Checks</h3>
+
+<h4>Quick checks to run after every step</h4>
+
+<ul>
+  <li>
+    <strong>EIS and CV:</strong> insulating layers raise \(R_{\text{ct}}\) and lower the peak current; nanomaterials do the reverse. Measured with ferri/ferrocyanide, \(\mathrm{[Fe(CN)_6]^{3-/4-}}\), as in the last lecture: each protein layer hinders the redox probe's access to the electrode.
+  </li>
+  <li>
+    <strong>UV–vis:</strong> protein absorbs at \(280\ \text{nm}\), DNA at \(260\ \text{nm}\); the AuNP plasmon (\(\sim 520\ \text{nm}\)) red-shifts when a bioreceptor layer raises the local refractive index around the particle. Best for nanoparticle conjugates in solution.
+  </li>
+  <li>
+    <strong>Contact angle:</strong> wettability changes after each layer: a quick, cheap check of surface chemistry. Seconds per sample.
+  </li>
+  <li>
+    <strong>AFM:</strong> height and roughness change; single antibodies can be imaged, even in liquid. Nanoscale topography without vacuum.
+  </li>
+</ul>
+
+<h3>Worked Example</h3>
+
+<div class="problem">
+
+  <p class="problem-tag">Problem 1</p>
+
+  <p>
+    Building the evidence for an antibody sensor: an antibody sensor is made by
+    (1) modifying a glassy carbon electrode (GCE) with rGO, (2) adding AuNPs,
+    (3) attaching the antibody by EDC/NHS coupling, (4) blocking with BSA, and
+    (5) testing its function. For each step, state what should change and which
+    techniques give the best evidence.
+  </p>
+
+  <details class="solution">
+
+    <summary>Solution</summary>
+
+    <div class="solution-body">
+
+      <p><strong>Idea:</strong> apply the golden rule: compare the surface before and after each step, and choose the techniques that answer that layer's question (structure for the nanomaterials, chemistry for the bioreceptor, electrochemistry for coverage and function).</p>
+
+      <table class="bs-table">
+        <tr>
+          <th>Fabrication step</th>
+          <th>What should change</th>
+          <th>Best evidence</th>
+        </tr>
+        <tr>
+          <th scope="row">1. GCE \(\rightarrow\) rGO</th>
+          <td>Wrinkled sheets; D and G bands; broad (002) near \(24\text{–}26^\circ\); \(R_{\text{ct}}\) falls</td>
+          <td>SEM, Raman, XRD, EIS</td>
+        </tr>
+        <tr>
+          <th scope="row">2. + AuNPs</th>
+          <td>Bright \(10\text{–}30\ \text{nm}\) particles; Au (111) at \(38.2^\circ\); \(\text{Au } 4f\) at \(84.0\ \text{eV}\); peak current rises</td>
+          <td>SEM, TEM, XRD, XPS, CV</td>
+        </tr>
+        <tr>
+          <th scope="row">3. + antibody (EDC/NHS)</th>
+          <td>Amide I/II bands; N 1s near \(400\ \text{eV}\) and \(\mathrm{N{-}C{=}O}\) in C 1s; globular coating; \(R_{\text{ct}}\) rises</td>
+          <td>FTIR, XPS, SEM, EIS</td>
+        </tr>
+        <tr>
+          <th scope="row">4. + BSA blocking</th>
+          <td>\(R_{\text{ct}}\) rises again; amide bands grow</td>
+          <td>EIS, FTIR</td>
+        </tr>
+        <tr>
+          <th scope="row">5. Function test</th>
+          <td>Signal changes with target concentration; no response to a non-target protein</td>
+          <td>DPV or SWV calibration</td>
+        </tr>
+      </table>
+
+      <p>
+        Conductive layers (rGO, AuNPs) lower \(R_{\text{ct}}\) and raise the peak
+        current, while each protein layer (antibody, BSA) raises \(R_{\text{ct}}\).
+        BSA is itself a protein, so the amide bands grow after blocking. The
+        function test confirms both sensitivity (calibration) and selectivity
+        (non-target control).
+      </p>
+
+      <p class="answer">
+        <strong>Answer:</strong> structure-first evidence for the nanomaterial
+        steps (SEM, Raman, XRD, TEM), direct chemical evidence for the antibody
+        step (FTIR, XPS), EIS/CV after every layer, and a DPV or SWV calibration
+        with a non-target control to prove the finished sensor works.
+      </p>
+
+    </div>
+
+  </details>
+
+</div>
+
+
+        <hr>
+    </div>
+</body>
